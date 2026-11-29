@@ -1,0 +1,26 @@
+@use "variables" as *;
+
+.code-block {
+  margin-bottom: 15px;
+  padding: 20px 20px 20px 15px;
+  border-left: 6px solid $base-blue-color;
+  background-color: #f0f0f0;
+  color: #414141;
+  font-weight: bold;
+
+  &__token {
+    color: var(--shiki-light);
+  }
+}
+
+// Тёмные статьи. Селектор должен быть сильнее, чем `.article:nth-child(2n) *`
+.article_dark,
+.article:nth-child(2n) {
+  .code-block {
+    background-color: #3e4148;
+  }
+
+  .code-block__token {
+    color: var(--shiki-dark);
+  }
+}
