@@ -5,7 +5,7 @@ import { articles } from "@/content/articles";
 export default function Home() {
   return (
     <div className="main-wrapper">
-      <Sidebar items={articles} />
+      <Sidebar items={articles.map(({ id, title }) => ({ id, title }))} />
       <main className="content">
         <div className="wrapper">
           <header className="header">

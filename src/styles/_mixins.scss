@@ -1,3 +1,11 @@
+@use "variables" as *;
+
+@mixin mobile {
+  @media (max-width: ($breakpoint-desktop - 0.02px)) {
+    @content;
+  }
+}
+
 @mixin font($font-s, $font-h, $font-c, $font-ls: normal) {
   font-size: $font-s;
   line-height: $font-h;

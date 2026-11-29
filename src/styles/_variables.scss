@@ -1,5 +1,4 @@
 /* main variables */
-$min-width: 402px;
 $base-bg: #f6f6f6;
 $base-font-size: 16px;
 $base-line-height: 1.4;
@@ -23,3 +22,7 @@ $line-height-h3: 1.4;
 $menu-left-indent-desk: 20px;
 $menu-width: 300px;
 $header-height: 70px;
+
+// Ниже этой ширины меню прячется и открывается кнопкой
+$breakpoint-desktop: 1024px;
+$header-height-mobile: 56px;

@@ -1,4 +1,5 @@
 @use "variables" as *;
+@use "mixins" as *;
 
 .code-block {
   margin-bottom: 15px;
@@ -7,6 +8,16 @@
   background-color: #f0f0f0;
   color: #414141;
   font-weight: bold;
+  overflow-x: auto; // длинные строки прокручиваются внутри блока
+
+  @include mobile {
+    padding: 14px 12px;
+    font-size: 13px;
+
+    code {
+      font-size: inherit;
+    }
+  }
 
   &__token {
     color: var(--shiki-light);

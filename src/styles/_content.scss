@@ -65,21 +65,16 @@ img {
 
 .main-wrapper {
    padding: 0;
-   min-width: $min-width;
    width: 100%;
    position: relative;
    overflow: hidden;
    min-height: 100%;
 }
-.wrapper {
-   min-width: $min-width;
-}
-
 .content {
-   min-width: $min-width;
    text-align: left;
    width: 100%;
    height: 100vh;
+   height: 100dvh; // учитывает адресную строку мобильных браузеров
    overflow-y: auto;
    background: $base-bg;
 }
@@ -87,6 +82,8 @@ img {
 .sidebar {
    width: $menu-width;
    height: 100vh;
+   height: 100dvh;
+   overflow-y: auto;
    position: fixed;
    top: 0;
    left: 0;
@@ -109,6 +106,83 @@ img {
    &__menu-item {
       padding: 10px 10px 10px $menu-left-indent-desk;
    }
+
+   @include mobile {
+      width: min($menu-width, 85vw);
+      visibility: hidden;
+      transform: translateX(-100%);
+      transition:
+         transform 0.3s ease,
+         visibility 0.3s;
+
+      &_open {
+         visibility: visible;
+         transform: none;
+      }
+      &__header {
+         height: $header-height-mobile;
+         padding-left: $header-height-mobile; // место под кнопку меню
+      }
+      &__menu-item {
+         padding: 0;
+      }
+      &__menu-link {
+         display: block;
+         padding: 12px 10px 12px $menu-left-indent-desk;
+         overflow-wrap: anywhere;
+      }
+   }
+}
+
+.menu-toggle,
+.menu-overlay {
+   display: none;
+}
+
+@include mobile {
+   .menu-toggle {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      position: fixed;
+      top: 6px;
+      left: 6px;
+      z-index: 11;
+      width: 44px;
+      height: 44px;
+      padding: 0 10px;
+      border: 0;
+      background: transparent;
+
+      &:focus-visible {
+         outline: 2px solid $base-blue-color !important;
+      }
+      &__bar {
+         height: 2px;
+         background: #fff;
+         transition: transform 0.3s ease, opacity 0.3s ease;
+      }
+      // открытое меню: три полоски складываются в крестик
+      &[aria-expanded="true"] {
+         .menu-toggle__bar:nth-child(1) {
+            transform: translateY(7px) rotate(45deg);
+         }
+         .menu-toggle__bar:nth-child(2) {
+            opacity: 0;
+         }
+         .menu-toggle__bar:nth-child(3) {
+            transform: translateY(-7px) rotate(-45deg);
+         }
+      }
+   }
+   .menu-overlay {
+      display: block;
+      position: fixed;
+      inset: 0;
+      z-index: 9;
+      background: rgba(0, 0, 0, 0.5);
+   }
 }
 
 .header {
@@ -120,11 +194,25 @@ img {
    * {
       color: #fff;
    }
+
+   @include mobile {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      height: $header-height-mobile;
+      padding: 0 $header-height-mobile;
+   }
 }
 
 .article {
    padding: 20px $menu-width 20px ($menu-width + 20px);
    border: 1px solid transparent;
+   overflow-wrap: break-word;
+
+   @include mobile {
+      padding: 20px 16px;
+      scroll-margin-top: $header-height-mobile; // чтобы заголовок не уходил под шапку
+   }
 
    &__title {
       margin: 0 0 15px;
@@ -137,6 +225,10 @@ img {
    }
    &__content {
       padding: 0 0 0 20px;
+
+      @include mobile {
+         padding: 0;
+      }
    }
    &__links {
       padding: 15px;
