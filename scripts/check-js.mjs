@@ -28,9 +28,10 @@ for (let m; (m = re.exec(source)); ) {
   }
   const actual = [];
   const sink = (...args) => actual.push(show(args));
-  const sandbox = { console: { log: sink, warn: sink, error: sink, info: sink } };
+  const sandbox = { console: { log: sink, warn: sink, error: sink, info: sink }, structuredClone, setTimeout, queueMicrotask };
   try {
     vm.runInNewContext(code, sandbox, { timeout: 2000 });
+    await new Promise((resolve) => setTimeout(resolve, 20)); // дать выполниться промисам и таймерам
   } catch (e) {
     failed++;
     console.log(`FAIL js at line ${line}: ${e.name}: ${e.message}`);

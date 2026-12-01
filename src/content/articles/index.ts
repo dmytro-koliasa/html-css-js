@@ -180,6 +180,28 @@ import { javascriptBasicsCurrying } from "./javascript-basics/currying";
 import { javascriptBasicsThisKeyword } from "./javascript-basics/this-keyword";
 import { javascriptBasicsThisEs6 } from "./javascript-basics/this-es6";
 import { javascriptBasicsCallApplyBind } from "./javascript-basics/call-apply-bind";
+import { javascriptBasicsStringsSplitSubstring } from "./javascript-basics/strings-split-substring";
+import { javascriptBasicsRegexpBasics } from "./javascript-basics/regexp-basics";
+import { javascriptBasicsRegexpValidate } from "./javascript-basics/regexp-validate";
+import { javascriptBasicsUnicode } from "./javascript-basics/unicode";
+import { javascriptBasicsArrays } from "./javascript-basics/arrays";
+import { javascriptBasicsArrayMutating } from "./javascript-basics/array-mutating";
+import { javascriptBasicsArrayIsarray } from "./javascript-basics/array-isarray";
+import { javascriptBasicsForeachVsMap } from "./javascript-basics/foreach-vs-map";
+import { javascriptBasicsObjectCreate } from "./javascript-basics/object-create";
+import { javascriptBasicsObjectKeys } from "./javascript-basics/object-keys";
+import { javascriptBasicsObjectCompare } from "./javascript-basics/object-compare";
+import { javascriptBasicsObjectClone } from "./javascript-basics/object-clone";
+import { javascriptBasicsInForIn } from "./javascript-basics/in-for-in";
+import { javascriptBasicsImmutability } from "./javascript-basics/immutability";
+import { javascriptBasicsIteration } from "./javascript-basics/iteration";
+import { javascriptBasicsHostNativeObjects } from "./javascript-basics/host-native-objects";
+import { javascriptBasicsJsDebugging } from "./javascript-basics/js-debugging";
+import { javascriptBasicsErrorTypes } from "./javascript-basics/error-types";
+import { javascriptBasicsTryCatchFinally } from "./javascript-basics/try-catch-finally";
+import { javascriptBasicsConsoleMethods } from "./javascript-basics/console-methods";
+import { javascriptBasicsAsyncErrors } from "./javascript-basics/async-errors";
+import { javascriptBasicsThrow } from "./javascript-basics/throw";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -394,6 +416,28 @@ export const categories: Category[] = [
       javascriptBasicsThisKeyword,
       javascriptBasicsThisEs6,
       javascriptBasicsCallApplyBind,
+      javascriptBasicsStringsSplitSubstring,
+      javascriptBasicsRegexpBasics,
+      javascriptBasicsRegexpValidate,
+      javascriptBasicsUnicode,
+      javascriptBasicsArrays,
+      javascriptBasicsArrayMutating,
+      javascriptBasicsArrayIsarray,
+      javascriptBasicsForeachVsMap,
+      javascriptBasicsObjectCreate,
+      javascriptBasicsObjectKeys,
+      javascriptBasicsObjectCompare,
+      javascriptBasicsObjectClone,
+      javascriptBasicsInForIn,
+      javascriptBasicsImmutability,
+      javascriptBasicsIteration,
+      javascriptBasicsHostNativeObjects,
+      javascriptBasicsJsDebugging,
+      javascriptBasicsErrorTypes,
+      javascriptBasicsTryCatchFinally,
+      javascriptBasicsConsoleMethods,
+      javascriptBasicsAsyncErrors,
+      javascriptBasicsThrow,
     ],
   },
   { slug: "javascript-advanced", title: "JavaScript Advanced", articles: [] },
