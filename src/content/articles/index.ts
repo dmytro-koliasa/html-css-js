@@ -161,6 +161,25 @@ import { responsiveDesignSvgEmbedding } from "./responsive-design/svg-embedding"
 import { responsiveDesignSvgTransform } from "./responsive-design/svg-transform";
 import { responsiveDesignSvgOptimize } from "./responsive-design/svg-optimize";
 import { responsiveDesignIconFontsVsSvg } from "./responsive-design/icon-fonts-vs-svg";
+import { javascriptBasicsJsTypes } from "./javascript-basics/js-types";
+import { javascriptBasicsNullUndefinedUndeclared } from "./javascript-basics/null-undefined-undeclared";
+import { javascriptBasicsMutableImmutable } from "./javascript-basics/mutable-immutable";
+import { javascriptBasicsEquality } from "./javascript-basics/equality";
+import { javascriptBasicsSymbol } from "./javascript-basics/symbol";
+import { javascriptBasicsJsDataStructures } from "./javascript-basics/js-data-structures";
+import { javascriptBasicsVarLetConst } from "./javascript-basics/var-let-const";
+import { javascriptBasicsHoisting } from "./javascript-basics/hoisting";
+import { javascriptBasicsScopes } from "./javascript-basics/scopes";
+import { javascriptBasicsDeclarationPlace } from "./javascript-basics/declaration-place";
+import { javascriptBasicsReferenceVsValue } from "./javascript-basics/reference-vs-value";
+import { javascriptBasicsStrictMode } from "./javascript-basics/strict-mode";
+import { javascriptBasicsTranspiledLanguages } from "./javascript-basics/transpiled-languages";
+import { javascriptBasicsClosures } from "./javascript-basics/closures";
+import { javascriptBasicsAnonymousFunctions } from "./javascript-basics/anonymous-functions";
+import { javascriptBasicsCurrying } from "./javascript-basics/currying";
+import { javascriptBasicsThisKeyword } from "./javascript-basics/this-keyword";
+import { javascriptBasicsThisEs6 } from "./javascript-basics/this-es6";
+import { javascriptBasicsCallApplyBind } from "./javascript-basics/call-apply-bind";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -356,6 +375,25 @@ export const categories: Category[] = [
       nodelist,
       htmlcollection,
       xmlhttprequest,
+      javascriptBasicsJsTypes,
+      javascriptBasicsNullUndefinedUndeclared,
+      javascriptBasicsMutableImmutable,
+      javascriptBasicsEquality,
+      javascriptBasicsSymbol,
+      javascriptBasicsJsDataStructures,
+      javascriptBasicsVarLetConst,
+      javascriptBasicsHoisting,
+      javascriptBasicsScopes,
+      javascriptBasicsDeclarationPlace,
+      javascriptBasicsReferenceVsValue,
+      javascriptBasicsStrictMode,
+      javascriptBasicsTranspiledLanguages,
+      javascriptBasicsClosures,
+      javascriptBasicsAnonymousFunctions,
+      javascriptBasicsCurrying,
+      javascriptBasicsThisKeyword,
+      javascriptBasicsThisEs6,
+      javascriptBasicsCallApplyBind,
     ],
   },
   { slug: "javascript-advanced", title: "JavaScript Advanced", articles: [] },
