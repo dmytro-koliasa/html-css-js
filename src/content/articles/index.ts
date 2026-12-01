@@ -221,6 +221,19 @@ import { javascriptAdvancedSyncVsAsync } from "./javascript-advanced/sync-vs-asy
 import { javascriptAdvancedAsyncAwait } from "./javascript-advanced/async-await";
 import { javascriptAdvancedSyncAsyncPromise } from "./javascript-advanced/sync-async-promise";
 import { javascriptAdvancedAsyncErrorHandling } from "./javascript-advanced/async-error-handling";
+import { javascriptAdvancedDesignPatterns } from "./javascript-advanced/design-patterns";
+import { javascriptAdvancedScalableCode } from "./javascript-advanced/scalable-code";
+import { javascriptAdvancedModuleFacadeMediator } from "./javascript-advanced/module-facade-mediator";
+import { javascriptAdvancedMvc } from "./javascript-advanced/mvc";
+import { javascriptAdvancedIifeModulePattern } from "./javascript-advanced/iife-module-pattern";
+import { javascriptAdvancedDependencyInjection } from "./javascript-advanced/dependency-injection";
+import { javascriptAdvancedSingleton } from "./javascript-advanced/singleton";
+import { javascriptAdvancedCacheBusting } from "./javascript-advanced/cache-busting";
+import { javascriptAdvancedDataStructuresOverview } from "./javascript-advanced/data-structures-overview";
+import { javascriptAdvancedStackQueueHash } from "./javascript-advanced/stack-queue-hash";
+import { javascriptAdvancedDataStructuresFrontend } from "./javascript-advanced/data-structures-frontend";
+import { javascriptAdvancedComplexity } from "./javascript-advanced/complexity";
+import { javascriptAdvancedWhyAlgorithms } from "./javascript-advanced/why-algorithms";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -482,6 +495,19 @@ export const categories: Category[] = [
       javascriptAdvancedAsyncAwait,
       javascriptAdvancedSyncAsyncPromise,
       javascriptAdvancedAsyncErrorHandling,
+      javascriptAdvancedDesignPatterns,
+      javascriptAdvancedScalableCode,
+      javascriptAdvancedModuleFacadeMediator,
+      javascriptAdvancedMvc,
+      javascriptAdvancedIifeModulePattern,
+      javascriptAdvancedDependencyInjection,
+      javascriptAdvancedSingleton,
+      javascriptAdvancedCacheBusting,
+      javascriptAdvancedDataStructuresOverview,
+      javascriptAdvancedStackQueueHash,
+      javascriptAdvancedDataStructuresFrontend,
+      javascriptAdvancedComplexity,
+      javascriptAdvancedWhyAlgorithms,
     ],
   },
   { slug: "web-api", title: "Web API", articles: [] },
