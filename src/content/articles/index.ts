@@ -124,6 +124,17 @@ import { cssProcessingPreVsPostProcessing } from "./css-processing/pre-vs-post-p
 import { cssProcessingAutoprefixer } from "./css-processing/autoprefixer";
 import { cssProcessingPostcss } from "./css-processing/postcss";
 import { cssProcessingPostcssPlugins } from "./css-processing/postcss-plugins";
+import { responsiveDesignViewports } from "./responsive-design/viewports";
+import { responsiveDesignViewportMeta } from "./responsive-design/viewport-meta";
+import { responsiveDesignViewportAccessibility } from "./responsive-design/viewport-accessibility";
+import { responsiveDesignViewportOptions } from "./responsive-design/viewport-options";
+import { responsiveDesignPrintStyles } from "./responsive-design/print-styles";
+import { responsiveDesignStylesheetByWidth } from "./responsive-design/stylesheet-by-width";
+import { responsiveDesignMediaQueries } from "./responsive-design/media-queries";
+import { responsiveDesignMediaQueriesSyntax } from "./responsive-design/media-queries-syntax";
+import { responsiveDesignDeviceWidth } from "./responsive-design/device-width";
+import { responsiveDesignMobileFirstQueries } from "./responsive-design/mobile-first-queries";
+import { responsiveDesignMediaQueriesSass } from "./responsive-design/media-queries-sass";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -265,7 +276,23 @@ export const categories: Category[] = [
       cssProcessingPostcssPlugins,
     ],
   },
-  { slug: "responsive-design", title: "Responsive Design", articles: [] },
+  {
+    slug: "responsive-design",
+    title: "Responsive Design",
+    articles: [
+      responsiveDesignViewports,
+      responsiveDesignViewportMeta,
+      responsiveDesignViewportAccessibility,
+      responsiveDesignViewportOptions,
+      responsiveDesignPrintStyles,
+      responsiveDesignStylesheetByWidth,
+      responsiveDesignMediaQueries,
+      responsiveDesignMediaQueriesSyntax,
+      responsiveDesignDeviceWidth,
+      responsiveDesignMobileFirstQueries,
+      responsiveDesignMediaQueriesSass,
+    ],
+  },
   {
     slug: "javascript-basics",
     title: "JavaScript Basics",
