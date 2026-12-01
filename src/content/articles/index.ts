@@ -135,6 +135,14 @@ import { responsiveDesignMediaQueriesSyntax } from "./responsive-design/media-qu
 import { responsiveDesignDeviceWidth } from "./responsive-design/device-width";
 import { responsiveDesignMobileFirstQueries } from "./responsive-design/mobile-first-queries";
 import { responsiveDesignMediaQueriesSass } from "./responsive-design/media-queries-sass";
+import { responsiveDesignPixelDensity } from "./responsive-design/pixel-density";
+import { responsiveDesignDeviceCssPixels } from "./responsive-design/device-css-pixels";
+import { responsiveDesignDevicePixelRatio } from "./responsive-design/device-pixel-ratio";
+import { responsiveDesignDprInCss } from "./responsive-design/dpr-in-css";
+import { responsiveDesignAdaptiveVsResponsive } from "./responsive-design/adaptive-vs-responsive";
+import { responsiveDesignMobileFirstVsDesktopFirst } from "./responsive-design/mobile-first-vs-desktop-first";
+import { responsiveDesignDegradationVsEnhancement } from "./responsive-design/degradation-vs-enhancement";
+import { responsiveDesignNoscriptSupports } from "./responsive-design/noscript-supports";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -291,6 +299,14 @@ export const categories: Category[] = [
       responsiveDesignDeviceWidth,
       responsiveDesignMobileFirstQueries,
       responsiveDesignMediaQueriesSass,
+      responsiveDesignPixelDensity,
+      responsiveDesignDeviceCssPixels,
+      responsiveDesignDevicePixelRatio,
+      responsiveDesignDprInCss,
+      responsiveDesignAdaptiveVsResponsive,
+      responsiveDesignMobileFirstVsDesktopFirst,
+      responsiveDesignDegradationVsEnhancement,
+      responsiveDesignNoscriptSupports,
     ],
   },
   {

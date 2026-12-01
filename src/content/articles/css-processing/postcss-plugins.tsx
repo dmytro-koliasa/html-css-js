@@ -55,7 +55,7 @@ export const cssProcessingPostcssPlugins: ArticleData = {
   id: "postcss-plugins",
   title: "Плагины PostCSS",
   links: [
-    readAbout("каталог плагинов", "https://github.com/postcss/postcss/blob/main/docs/plugins.md"),
+    readAbout("каталог плагинов", "https://github.com/postcss/postcss#plugins"),
     readAbout("postcss-preset-env", "https://preset-env.cssdb.org/"),
     readAbout("cssnano", "https://cssnano.github.io/cssnano/"),
   ],
