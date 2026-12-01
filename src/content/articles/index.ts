@@ -247,6 +247,20 @@ import { webApiListenersAttachDetach } from "./web-api/listeners-attach-detach";
 import { webApiDocumentListeners } from "./web-api/document-listeners";
 import { webApiPassiveOnce } from "./web-api/passive-once";
 import { webApiPointerEventsCss } from "./web-api/pointer-events-css";
+import { webApiDocumentLifecycle } from "./web-api/document-lifecycle";
+import { webApiDomContentLoaded } from "./web-api/dom-content-loaded";
+import { webApiSetAttribute } from "./web-api/set-attribute";
+import { webApiDataAttributes } from "./web-api/data-attributes";
+import { webApiLayoutThrashing } from "./web-api/layout-thrashing";
+import { webApiCallstackVsQueue } from "./web-api/callstack-vs-queue";
+import { webApiDomIntro } from "./web-api/dom-intro";
+import { webApiSelectNodes } from "./web-api/select-nodes";
+import { webApiDomTraversal } from "./web-api/dom-traversal";
+import { webApiDomTerms } from "./web-api/dom-terms";
+import { webApiDomMemoryLeaks } from "./web-api/dom-memory-leaks";
+import { webApiCreateDeleteNodes } from "./web-api/create-delete-nodes";
+import { webApiDomOptimization } from "./web-api/dom-optimization";
+import { webApiRepaintReflow } from "./web-api/repaint-reflow";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -540,6 +554,20 @@ export const categories: Category[] = [
       webApiDocumentListeners,
       webApiPassiveOnce,
       webApiPointerEventsCss,
+      webApiDocumentLifecycle,
+      webApiDomContentLoaded,
+      webApiSetAttribute,
+      webApiDataAttributes,
+      webApiLayoutThrashing,
+      webApiCallstackVsQueue,
+      webApiDomIntro,
+      webApiSelectNodes,
+      webApiDomTraversal,
+      webApiDomTerms,
+      webApiDomMemoryLeaks,
+      webApiCreateDeleteNodes,
+      webApiDomOptimization,
+      webApiRepaintReflow,
     ],
   },
   { slug: "accessibility-seo", title: "Web Accessibility and SEO", articles: [] },
