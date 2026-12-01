@@ -12,7 +12,7 @@ for (let m; (m = re.exec(source)); ) blocks.push({ lang: m[1], code: m[2], at: m
 // подключаемые файлы в примерах вымышленные: подставляем заглушку
 const stubImporter = {
   canonicalize: (url) => new URL("stub:" + url),
-  load: () => ({ contents: "$primary: #2c87ce;", syntax: "scss" }),
+  load: () => ({ contents: "$primary: #2c87ce !default;", syntax: "scss" }),
 };
 
 const norm = (css) => css.replace(/\s+/g, " ").replace(/\s*([{};:,])\s*/g, "$1").replace(/;}/g, "}").trim();

@@ -104,6 +104,22 @@ import { cssProcessingSassExtendProsCons } from "./css-processing/sass-extend-pr
 import { cssProcessingSassMixinMedia } from "./css-processing/sass-mixin-media";
 import { cssProcessingSassExtendParent } from "./css-processing/sass-extend-parent";
 import { cssProcessingSassExtendArgs } from "./css-processing/sass-extend-args";
+import { cssProcessingSassVariables } from "./css-processing/sass-variables";
+import { cssProcessingSassVsCssVariables } from "./css-processing/sass-vs-css-variables";
+import { cssProcessingSassInterpolation } from "./css-processing/sass-interpolation";
+import { cssProcessingSassAtRoot } from "./css-processing/sass-at-root";
+import { cssProcessingSassContent } from "./css-processing/sass-content";
+import { cssProcessingSassOptional } from "./css-processing/sass-optional";
+import { cssProcessingSassDebug } from "./css-processing/sass-debug";
+import { cssProcessingSassStackTrace } from "./css-processing/sass-stack-trace";
+import { cssProcessingSassFunctionsColors } from "./css-processing/sass-functions-colors";
+import { cssProcessingSassIntrospection } from "./css-processing/sass-introspection";
+import { cssProcessingSassStrings } from "./css-processing/sass-strings";
+import { cssProcessingSassDataStructures } from "./css-processing/sass-data-structures";
+import { cssProcessingSassMultidimensional } from "./css-processing/sass-multidimensional";
+import { cssProcessingSassDataTypes } from "./css-processing/sass-data-types";
+import { cssProcessingSassArguments } from "./css-processing/sass-arguments";
+import { cssProcessingSassTypeCasting } from "./css-processing/sass-type-casting";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -223,6 +239,22 @@ export const categories: Category[] = [
       cssProcessingSassMixinMedia,
       cssProcessingSassExtendParent,
       cssProcessingSassExtendArgs,
+      cssProcessingSassVariables,
+      cssProcessingSassVsCssVariables,
+      cssProcessingSassInterpolation,
+      cssProcessingSassAtRoot,
+      cssProcessingSassContent,
+      cssProcessingSassOptional,
+      cssProcessingSassDebug,
+      cssProcessingSassStackTrace,
+      cssProcessingSassFunctionsColors,
+      cssProcessingSassIntrospection,
+      cssProcessingSassStrings,
+      cssProcessingSassDataStructures,
+      cssProcessingSassMultidimensional,
+      cssProcessingSassDataTypes,
+      cssProcessingSassArguments,
+      cssProcessingSassTypeCasting,
     ],
   },
   { slug: "responsive-design", title: "Responsive Design", articles: [] },
