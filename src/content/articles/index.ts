@@ -61,6 +61,23 @@ import { cssCssAbsolute } from "./css/css-absolute";
 import { cssCssRelative } from "./css/css-relative";
 import { cssCssFixed } from "./css/css-fixed";
 import { cssCssSticky } from "./css/css-sticky";
+import { cssCssDesignGrid } from "./css/css-design-grid";
+import { cssCssGridProblems } from "./css/css-grid-problems";
+import { cssCssFloat } from "./css/css-float";
+import { cssCssClearfix } from "./css/css-clearfix";
+import { cssCssWidths } from "./css/css-widths";
+import { cssCssFlexVsGrid } from "./css/css-flex-vs-grid";
+import { cssCssGridVsFrameworks } from "./css/css-grid-vs-frameworks";
+import { cssCssGridConcepts } from "./css/css-grid-concepts";
+import { cssCssColumns } from "./css/css-columns";
+import { cssCssMethodologies } from "./css/css-methodologies";
+import { cssCssMethodologyCons } from "./css/css-methodology-cons";
+import { cssBemBasics } from "./css/bem-basics";
+import { cssBemIndependentBlock } from "./css/bem-independent-block";
+import { cssBemNotations } from "./css/bem-notations";
+import { cssBemModifiers } from "./css/bem-modifiers";
+import { cssBemEncapsulation } from "./css/bem-encapsulation";
+import { cssBemTreeLevels } from "./css/bem-tree-levels";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -131,6 +148,23 @@ export const categories: Category[] = [
       cssCssRelative,
       cssCssFixed,
       cssCssSticky,
+      cssCssDesignGrid,
+      cssCssGridProblems,
+      cssCssFloat,
+      cssCssClearfix,
+      cssCssWidths,
+      cssCssFlexVsGrid,
+      cssCssGridVsFrameworks,
+      cssCssGridConcepts,
+      cssCssColumns,
+      cssCssMethodologies,
+      cssCssMethodologyCons,
+      cssBemBasics,
+      cssBemIndependentBlock,
+      cssBemNotations,
+      cssBemModifiers,
+      cssBemEncapsulation,
+      cssBemTreeLevels,
     ],
   },
   { slug: "css-processing", title: "CSS Pre and Post Processing", articles: [] },

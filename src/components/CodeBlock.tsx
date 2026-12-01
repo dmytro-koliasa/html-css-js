@@ -4,7 +4,7 @@ import { codeToTokens, type BundledLanguage, type ThemedToken } from "shiki";
 type Props = {
   /** Исходный код. Пробелы и переносы строк сохраняются */
   children: string;
-  lang?: BundledLanguage;
+  lang?: BundledLanguage | "text";
 };
 
 // Отделяет отступ строки от кода, чтобы перенос не мог случиться сразу после пробелов
