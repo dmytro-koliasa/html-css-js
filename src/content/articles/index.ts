@@ -35,6 +35,18 @@ import { fieldsetLabel } from "./html/fieldset-label";
 import { html5Platform } from "./html/html5-platform";
 import { structuralElements } from "./html/structural-elements";
 import { hgroup } from "./html/hgroup";
+import { cssCssAcronym } from "./css/css-acronym";
+import { cssCssSelectors } from "./css/css-selectors";
+import { cssCssShorthand } from "./css/css-shorthand";
+import { cssCssUniversalValues } from "./css/css-universal-values";
+import { cssCssPseudo } from "./css/css-pseudo";
+import { cssCssNth } from "./css/css-nth";
+import { cssCssNamespace } from "./css/css-namespace";
+import { cssCssLineHeightBaseline } from "./css/css-line-height-baseline";
+import { cssCssBfc } from "./css/css-bfc";
+import { cssCssBlockInline } from "./css/css-block-inline";
+import { cssCssMarginCollapse } from "./css/css-margin-collapse";
+import { cssCssBoxModel } from "./css/css-box-model";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -75,7 +87,24 @@ export const categories: Category[] = [
       hgroup,
     ],
   },
-  { slug: "css", title: "CSS", articles: [] },
+  {
+    slug: "css",
+    title: "CSS",
+    articles: [
+      cssCssAcronym,
+      cssCssSelectors,
+      cssCssShorthand,
+      cssCssUniversalValues,
+      cssCssPseudo,
+      cssCssNth,
+      cssCssNamespace,
+      cssCssLineHeightBaseline,
+      cssCssBfc,
+      cssCssBlockInline,
+      cssCssMarginCollapse,
+      cssCssBoxModel,
+    ],
+  },
   { slug: "css-processing", title: "CSS Pre and Post Processing", articles: [] },
   { slug: "responsive-design", title: "Responsive Design", articles: [] },
   {
