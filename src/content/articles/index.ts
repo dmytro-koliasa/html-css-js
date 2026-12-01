@@ -47,6 +47,20 @@ import { cssCssBfc } from "./css/css-bfc";
 import { cssCssBlockInline } from "./css/css-block-inline";
 import { cssCssMarginCollapse } from "./css/css-margin-collapse";
 import { cssCssBoxModel } from "./css/css-box-model";
+import { cssCssResetNormalize } from "./css/css-reset-normalize";
+import { cssCssBrowserIssues } from "./css/css-browser-issues";
+import { cssCssInheritance } from "./css/css-inheritance";
+import { cssCssCascade } from "./css/css-cascade";
+import { cssCssSources } from "./css/css-sources";
+import { cssCssCascadeOrder } from "./css/css-cascade-order";
+import { cssCssSpecificity } from "./css/css-specificity";
+import { cssCssErrorHandling } from "./css/css-error-handling";
+import { cssCssStackingContext } from "./css/css-stacking-context";
+import { cssCssNegativeZIndex } from "./css/css-negative-z-index";
+import { cssCssAbsolute } from "./css/css-absolute";
+import { cssCssRelative } from "./css/css-relative";
+import { cssCssFixed } from "./css/css-fixed";
+import { cssCssSticky } from "./css/css-sticky";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -103,6 +117,20 @@ export const categories: Category[] = [
       cssCssBlockInline,
       cssCssMarginCollapse,
       cssCssBoxModel,
+      cssCssResetNormalize,
+      cssCssBrowserIssues,
+      cssCssInheritance,
+      cssCssCascade,
+      cssCssSources,
+      cssCssCascadeOrder,
+      cssCssSpecificity,
+      cssCssErrorHandling,
+      cssCssStackingContext,
+      cssCssNegativeZIndex,
+      cssCssAbsolute,
+      cssCssRelative,
+      cssCssFixed,
+      cssCssSticky,
     ],
   },
   { slug: "css-processing", title: "CSS Pre and Post Processing", articles: [] },
