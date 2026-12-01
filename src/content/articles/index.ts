@@ -202,6 +202,25 @@ import { javascriptBasicsTryCatchFinally } from "./javascript-basics/try-catch-f
 import { javascriptBasicsConsoleMethods } from "./javascript-basics/console-methods";
 import { javascriptBasicsAsyncErrors } from "./javascript-basics/async-errors";
 import { javascriptBasicsThrow } from "./javascript-basics/throw";
+import { javascriptAdvancedReuseOop } from "./javascript-advanced/reuse-oop";
+import { javascriptAdvancedOopPillars } from "./javascript-advanced/oop-pillars";
+import { javascriptAdvancedPrototypeInheritance } from "./javascript-advanced/prototype-inheritance";
+import { javascriptAdvancedInheritanceKinds } from "./javascript-advanced/inheritance-kinds";
+import { javascriptAdvancedFunctionConstructor } from "./javascript-advanced/function-constructor";
+import { javascriptAdvancedProtoVsPrototype } from "./javascript-advanced/proto-vs-prototype";
+import { javascriptAdvancedAttributeVsProperty } from "./javascript-advanced/attribute-vs-property";
+import { javascriptAdvancedExtendingBuiltins } from "./javascript-advanced/extending-builtins";
+import { javascriptAdvancedClassVsConstructor } from "./javascript-advanced/class-vs-constructor";
+import { javascriptAdvancedStaticMembers } from "./javascript-advanced/static-members";
+import { javascriptAdvancedPrivateMembers } from "./javascript-advanced/private-members";
+import { javascriptAdvancedAsyncEvents } from "./javascript-advanced/async-events";
+import { javascriptAdvancedEventLoop } from "./javascript-advanced/event-loop";
+import { javascriptAdvancedCallbacks } from "./javascript-advanced/callbacks";
+import { javascriptAdvancedPromise } from "./javascript-advanced/promise";
+import { javascriptAdvancedSyncVsAsync } from "./javascript-advanced/sync-vs-async";
+import { javascriptAdvancedAsyncAwait } from "./javascript-advanced/async-await";
+import { javascriptAdvancedSyncAsyncPromise } from "./javascript-advanced/sync-async-promise";
+import { javascriptAdvancedAsyncErrorHandling } from "./javascript-advanced/async-error-handling";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -440,7 +459,31 @@ export const categories: Category[] = [
       javascriptBasicsThrow,
     ],
   },
-  { slug: "javascript-advanced", title: "JavaScript Advanced", articles: [] },
+  {
+    slug: "javascript-advanced",
+    title: "JavaScript Advanced",
+    articles: [
+      javascriptAdvancedReuseOop,
+      javascriptAdvancedOopPillars,
+      javascriptAdvancedPrototypeInheritance,
+      javascriptAdvancedInheritanceKinds,
+      javascriptAdvancedFunctionConstructor,
+      javascriptAdvancedProtoVsPrototype,
+      javascriptAdvancedAttributeVsProperty,
+      javascriptAdvancedExtendingBuiltins,
+      javascriptAdvancedClassVsConstructor,
+      javascriptAdvancedStaticMembers,
+      javascriptAdvancedPrivateMembers,
+      javascriptAdvancedAsyncEvents,
+      javascriptAdvancedEventLoop,
+      javascriptAdvancedCallbacks,
+      javascriptAdvancedPromise,
+      javascriptAdvancedSyncVsAsync,
+      javascriptAdvancedAsyncAwait,
+      javascriptAdvancedSyncAsyncPromise,
+      javascriptAdvancedAsyncErrorHandling,
+    ],
+  },
   { slug: "web-api", title: "Web API", articles: [] },
   { slug: "accessibility-seo", title: "Web Accessibility and SEO", articles: [] },
   { slug: "web-performance", title: "Web Performance", articles: [] },
