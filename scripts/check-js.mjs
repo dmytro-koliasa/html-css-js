@@ -19,7 +19,7 @@ let checked = 0;
 for (let m; (m = re.exec(source)); ) {
   const code = m[2];
   const line = source.slice(0, m.index).split("\n").length;
-  if (/\b(document|window|fetch|require|XMLHttpRequest|localStorage|navigator)\b|\/\/ skip/.test(code)) continue;
+  if (/\b(document|window|fetch|require|XMLHttpRequest|localStorage|sessionStorage|navigator|Image|Worker|AudioContext)\b|\/\/ skip/.test(code)) continue;
 
   const expected = [];
   for (const l of code.split("\n")) {

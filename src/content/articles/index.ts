@@ -234,6 +234,19 @@ import { javascriptAdvancedStackQueueHash } from "./javascript-advanced/stack-qu
 import { javascriptAdvancedDataStructuresFrontend } from "./javascript-advanced/data-structures-frontend";
 import { javascriptAdvancedComplexity } from "./javascript-advanced/complexity";
 import { javascriptAdvancedWhyAlgorithms } from "./javascript-advanced/why-algorithms";
+import { webApiEventDelegation } from "./web-api/event-delegation";
+import { webApiEventThisTarget } from "./web-api/event-this-target";
+import { webApiBubblingCapturing } from "./web-api/bubbling-capturing";
+import { webApiEventPhasesStop } from "./web-api/event-phases-stop";
+import { webApiBlockingEvents } from "./web-api/blocking-events";
+import { webApiImageLoadCache } from "./web-api/image-load-cache";
+import { webApiMouseenterVsMouseover } from "./web-api/mouseenter-vs-mouseover";
+import { webApiKeyEventsOrder } from "./web-api/key-events-order";
+import { webApiManyHandlers } from "./web-api/many-handlers";
+import { webApiListenersAttachDetach } from "./web-api/listeners-attach-detach";
+import { webApiDocumentListeners } from "./web-api/document-listeners";
+import { webApiPassiveOnce } from "./web-api/passive-once";
+import { webApiPointerEventsCss } from "./web-api/pointer-events-css";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -510,7 +523,25 @@ export const categories: Category[] = [
       javascriptAdvancedWhyAlgorithms,
     ],
   },
-  { slug: "web-api", title: "Web API", articles: [] },
+  {
+    slug: "web-api",
+    title: "Web API",
+    articles: [
+      webApiEventDelegation,
+      webApiEventThisTarget,
+      webApiBubblingCapturing,
+      webApiEventPhasesStop,
+      webApiBlockingEvents,
+      webApiImageLoadCache,
+      webApiMouseenterVsMouseover,
+      webApiKeyEventsOrder,
+      webApiManyHandlers,
+      webApiListenersAttachDetach,
+      webApiDocumentListeners,
+      webApiPassiveOnce,
+      webApiPointerEventsCss,
+    ],
+  },
   { slug: "accessibility-seo", title: "Web Accessibility and SEO", articles: [] },
   { slug: "web-performance", title: "Web Performance", articles: [] },
   { slug: "version-control", title: "Version Control Systems", articles: [] },
