@@ -90,6 +90,20 @@ import { cssRenderingPipeline } from "./css/rendering-pipeline";
 import { cssTransformOverrides } from "./css/transform-overrides";
 import { cssTransformMatrix } from "./css/transform-matrix";
 import { cssSvgAnimation } from "./css/svg-animation";
+import { cssProcessingScssVsSass } from "./css-processing/scss-vs-sass";
+import { cssProcessingSassVsLess } from "./css-processing/sass-vs-less";
+import { cssProcessingSassImplementations } from "./css-processing/sass-implementations";
+import { cssProcessingSassLanguage } from "./css-processing/sass-language";
+import { cssProcessingSassImport } from "./css-processing/sass-import";
+import { cssProcessingSassDirectives } from "./css-processing/sass-directives";
+import { cssProcessingSassPartials } from "./css-processing/sass-partials";
+import { cssProcessingSassParentSelector } from "./css-processing/sass-parent-selector";
+import { cssProcessingSassNestingPitfalls } from "./css-processing/sass-nesting-pitfalls";
+import { cssProcessingSassMixinVsExtend } from "./css-processing/sass-mixin-vs-extend";
+import { cssProcessingSassExtendProsCons } from "./css-processing/sass-extend-pros-cons";
+import { cssProcessingSassMixinMedia } from "./css-processing/sass-mixin-media";
+import { cssProcessingSassExtendParent } from "./css-processing/sass-extend-parent";
+import { cssProcessingSassExtendArgs } from "./css-processing/sass-extend-args";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -191,7 +205,26 @@ export const categories: Category[] = [
       cssSvgAnimation,
     ],
   },
-  { slug: "css-processing", title: "CSS Pre and Post Processing", articles: [] },
+  {
+    slug: "css-processing",
+    title: "CSS Pre and Post Processing",
+    articles: [
+      cssProcessingScssVsSass,
+      cssProcessingSassVsLess,
+      cssProcessingSassImplementations,
+      cssProcessingSassLanguage,
+      cssProcessingSassImport,
+      cssProcessingSassDirectives,
+      cssProcessingSassPartials,
+      cssProcessingSassParentSelector,
+      cssProcessingSassNestingPitfalls,
+      cssProcessingSassMixinVsExtend,
+      cssProcessingSassExtendProsCons,
+      cssProcessingSassMixinMedia,
+      cssProcessingSassExtendParent,
+      cssProcessingSassExtendArgs,
+    ],
+  },
   { slug: "responsive-design", title: "Responsive Design", articles: [] },
   {
     slug: "javascript-basics",
