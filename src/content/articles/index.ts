@@ -120,6 +120,10 @@ import { cssProcessingSassMultidimensional } from "./css-processing/sass-multidi
 import { cssProcessingSassDataTypes } from "./css-processing/sass-data-types";
 import { cssProcessingSassArguments } from "./css-processing/sass-arguments";
 import { cssProcessingSassTypeCasting } from "./css-processing/sass-type-casting";
+import { cssProcessingPreVsPostProcessing } from "./css-processing/pre-vs-post-processing";
+import { cssProcessingAutoprefixer } from "./css-processing/autoprefixer";
+import { cssProcessingPostcss } from "./css-processing/postcss";
+import { cssProcessingPostcssPlugins } from "./css-processing/postcss-plugins";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -255,6 +259,10 @@ export const categories: Category[] = [
       cssProcessingSassDataTypes,
       cssProcessingSassArguments,
       cssProcessingSassTypeCasting,
+      cssProcessingPreVsPostProcessing,
+      cssProcessingAutoprefixer,
+      cssProcessingPostcss,
+      cssProcessingPostcssPlugins,
     ],
   },
   { slug: "responsive-design", title: "Responsive Design", articles: [] },

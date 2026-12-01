@@ -89,8 +89,14 @@ if (process.argv.includes("--links")) {
   // системный curl использует хранилище сертификатов Windows
   const curl = process.platform === "win32" ? "C:/Windows/System32/curl.exe" : "curl";
   for (const url of links) {
-    const r = spawnSync(curl, ["-s", "-L", "-o", os.devNull, "-w", "%{http_code}", "--max-time", "30", url], { encoding: "utf8" });
-    if (r.stdout !== "200") problems.push(`link ${r.stdout || r.error?.message} ${url}`);
+    // сбои бывают временными (503, таймаут), поэтому до трёх попыток
+    let status;
+    for (let attempt = 0; attempt < 3 && status !== "200"; attempt++) {
+      if (attempt) await sleep(3000);
+      const r = spawnSync(curl, ["-s", "-L", "-o", os.devNull, "-w", "%{http_code}", "--max-time", "30", url], { encoding: "utf8" });
+      status = r.stdout || "no response";
+    }
+    if (status !== "200") problems.push(`link ${status} ${url}`);
   }
   console.log(links.size, "links checked");
 }
