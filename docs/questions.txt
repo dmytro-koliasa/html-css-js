@@ -1,0 +1,506 @@
+HTML
+What is the W3C and WHATWG living standard? What is the difference between one and the other?
+What is a doctype, why is it needed (was needed)?
+What is a DTD, what is its practical meaning?
+Can you tell the difference among the specifications HTML version (1, 2, 3) 4.2, 5, 5.1?
+What is a "validator"? Give an example of an invalid HTML code?
+Why is it important to write valid code? How can you check the code for validity and what can help with this?
+How to declare html5 document, how to declare XHTML document? What is the difference?
+What tags can be not declared and the parser will create and close them by itself?
+What can be contained in the <head> section and what cannot?
+Describe the difference between <script>, <script async> and <script defer>
+How do serve a page with content in multiple languages?
+What are custom elements, how to declare them? What they should be instances of? What will happen if the custom element is declared incorrectly?
+How to serve a page with content in multiple languages?
+What is HTML semantics, what is its practical meaning?
+What are the basic constructs (<ul>, <ol>, <dl>, <figure>, <table>) and basic tags?
+What is the difference between structural semantics (<div>, <span>, <section>) and text semantics?
+Can <div> be in <p>?
+What is the semantic meaning of ul/ol/dl list types?
+What are the rules/recommendations of using <h> tags (<h1>, <h2>, etc)?
+What is permitted content for <figure>?
+What attributes have semantic meaning?
+What are the replaceable elements (interactive, embedded)? What is the practical meaning of the highlighting of this type? How do they behave?
+What are the presentational tags/attributes? What are the differences between presentational tags and presentational attributes?
+What is the semantic meaning of presentational tags in HTML5?
+What are tables, forms used for?
+What elements are included in the table, in what sequence?
+What is the scope of the table?
+What are the table cols, which properties are valid?
+What is <thead>/<tfoot> for? Does their order in the document somehow affect the display in the browser?
+What is the meaning of <fieldset> and <legend>? How to connect the "input" field with the "label"?
+Consider HTML5 as an open web platform. What are the building blocks of HTML5?
+What are the structural elements in HTML5?
+What is the practical meaning of using HTML5 structural elements? 
+What is the meaning of HTML5 headings flow?
+What is a <hgroup>?
+
+
+CSS
+What the acronym CSS stand for?
+What types of CSS selectors do you know?
+What is the shorthand rule? Describe any shorthand rule. Give an example of shorthand and a detailed (full) rule.
+What universal properties are present in CSS rules? What they are needed for? Do you know any "Regex like" selectors?
+What is the difference between a "pseudo-class" and a "pseudo-element"?
+What is the difference between the "nth-of-type()" and "nth-child()" selectors?
+What is "namespace selectors"? What they are needed for?
+What is the difference between "line-height" and "base-line"?
+Describe BFC (Block Formatting Context) and how it works.
+What is a "block" element, and what is an "inline" element? Can a "block" element be inside an "inline" element? What's the difference between "inline" and "inline-block"?
+What is the difference between a "block element" and a "block context formatting"?
+"Margin collapse" - what is that, why that happens, and how does it work?
+What is the "box model"? What box models do you know? Describe the difference between them.
+What's the difference between "resetting" and "normalizing" CSS? Which would you choose, and why?
+How would you approach fixing browser-specific styling issues?
+What basic CSS concepts do you know? What is the difference between inheritance, specificity, and cascading?
+What is "inheritance" in CSS? Could you specify the principle of what properties are inherited and what properties are not (in two words)? What properties are heritable and non-heritable (title them)?
+What is "cascading" in CSS? What is a cascade for? Why are there no parent selectors?
+What sources of rules do you know? What are the essence of the cascade and the practical role (user-styles, browser-styles, fallback styles)? What are "user styles," and what problem do they solve?
+Describe the full cascade stack (including virtual instances), animation. Specify real and virtual cascade instances.
+What is "specificity"? Describe the specificity calculation algorithm in selectors L3. What is the "specificity" of animation and transition properties?
+Why doesn't CSS crash with errors?
+What is z-index? Describe z-index and how the stacking context is formed. Why z-index may not work?
+What gives a negative z-index?
+What is an overlay context (stack context)?
+How to position an element "absolutely"? What does it mean?
+If the "position" is "relative", relatively to what an element is positioned?
+What is the position "fixed"? How to declare it. In which cases it will not work.
+What is the position "sticky"? How it works and why it might not work?
+What is a web design grid? What is it for?
+What are the problems of web design grid implementation (set percent, responsiveness, gaps, etc.)?
+Describe Floats and how they work. What is "float" created for?
+What are the various clearing float techniques and which is appropriate for what context?
+What is the difference between width, min-width, and max-width?
+What is the difference between "flex" and "grid" (CSS Grid)?
+What is the difference between CSS Grid and Design Grid (Sussy, Bootstrap, Foundation, etc.)?
+What basic grid concepts do you know? What do you know about the auto-placement algorithm? What is the difference between a "semantic" and a "non-semantic" grid? What are the pros and cons of each?
+How to layout the page using CSS columns? What are the pros and cons?
+Why do we need CSS methodologies? What "CSS problems" they intended to solve?
+Describe briefly CSS methodologies you know. What problems does each of them intended to solve?
+What is your favorite CSS methodology? What are the main disadvantages (cons, drawbacks, pitfalls, and caveats) of your favorite CSS methodology?
+What BEM stands for? What is a block, element, modifier?
+Describe the terminology of BEM? What is a BEM notation?
+What is an independent block?
+What forms/variants of BEM notation do you know?
+Can in BEM be elements of elements? Can there be modifiers of modifiers?
+Where can a modifier be in BEM, and in which case?
+How is "encapsulation" achieved in BEM?
+What is a BEM tree? What are override layers?
+What is the role of animation in UX and design?
+Explain some of the pros and cons of CSS animations versus JavaScript animations.
+What is the difference between "transition" and "animation"? What one can, what the other cannot? What is "easing"?
+What methods of optimizing animations and transformations do you know?
+Which properties can be animated and which cannot? What properties can be "easily animated" (require fewer computer resources)? What is FLIP-technic?
+What is a composite layer? What methods do you know to shift an element to a composite layer? What elements are in the composite layer by default? How to debug composite layers?
+What do you know about CSS animation performance issues? What is GPU rendering? What is the "paint" process? How to debug it?
+When to use "will-change" property? When is it better to avoid using it?
+Can you describe the rendering pipeline of modern browsers (Parse-StyleCalc-Layout-Paint-Composite)?
+Why "transform" does not accept the complete rules of each transformation?
+What is a "transformation matrix"?
+How to animate SVG?
+ 
+CSS Pre and Post Processing
+What is SCSS? What is the difference between SASS and SCSS?
+How is SASS different from LESS? What pros and cons of each of them?
+What language is SASS written in?
+Which SASS/SCSS implementation is actively supported?
+Can you describe SASS in terms of a programming language? What is "precision" and why is it practical?
+How to include one SASS file into another one SASS file?
+What basic directives do you know?
+What are the differences between "partials" files and "standalone" files?
+What is a "&" parent reference? What are its features when used in extends and in the case of combinatorial selectors? 
+What issues and pitfalls of using "nesting" do you know?
+What's the difference between a "mixin" and "extend"?
+Pros and cons of "extends". What is the position of the "extends", with the usual class and placeholder selectors with nesting?
+How to use a "mixin" in media?
+How to use an "extend" with reference parent?
+How to use an "extend" and arguments?
+What are SASS variables? Where are the best practices for SASS variables?
+What the difference between SASS variables and CSS custom properties (CSS variables)?
+How to interpolate SASS variables?
+What is the "interpolation"? When is it needed? How to declare?
+What is the purpose of the @at-root directive?
+What does the @content directive do?
+What is "!optional" in variables used for?
+What are the directives "debug", "warn", and "error" used for? How does SASS process them?
+How to analyze SASS stack-trace?
+What SASS functions do you know? How to make the color darker, lighter in SCSS?
+What SASS color functions and color operations do you know?
+What SASS introspection functions do you know?
+What SASS string functions do you know?
+What data structures in SASS and their methods do you know? What they are useful for?
+How to deal with multidimensional lists and maps in SASS?
+What data types are in SASS? What is "optional"? What is "null"?
+What is "named" and "unnamed", "default", and "undeclared" arguments? What is the order of the arguments?
+How do SASS cast (coerce, convert) types?
+What is the difference between preprocessing and postprocessing?
+What is an "autoprefixer"?
+What is PostCSS? What tools do you know that use PostCSS?
+What PostCSS plugins do you know?
+ 
+Responsive Design
+What is Visual Viewport and what is Layout Viewport?
+Why viewport meta tag was introduced? What problems does it solve?
+What happens if we don't have a viewport meta tag?
+What does the correct viewport meta tag declaration look like in terms of accessibility?
+Where exactly viewport meta tag should be located in the HTML document?
+What viewport meta tag instructions do you know? What exactly does each of them affect?
+Do the viewport meta tag instructions apply to visual viewport or layout viewport or both of them?
+How to write special styles for printing?
+How to connect a stylesheet for a specific screen resolution?
+What are Media Queries? What are they needed for?
+Describe Media Queries syntax. What options can be used for media type, media features? How to compose a complex media query using logical operators? How to combine multiple media queries into a single rule?
+What is the difference between min-device-width and min-width? What is better to use and why?
+If you're implementing the mobile-first approach, what conditions will you use for Media Queries: min-width, min-device-width, max-width, max-device-width or all of them?
+If you're implementing the desktop-first approach, what conditions will you use for Media Queries: min-width, min-device-width, max-width, max-device-width or all of them?
+How to effectively organize work with media queries in SASS/LESS?
+What is Pixel Density (PPI/DPI)?
+How does Pixel Density affect graphics?
+What is the difference between Device Pixels and CSS Pixels? Are they always equal to each other?
+What is the Device Pixel Ratio?
+Why was the Device Pixel Ratio introduced? What problems does it solve?
+How to check the device pixel ratio in CSS? When and why is it might be needed?
+What is the difference between "adaptive design" and "responsive design"?
+When is it better to use the "adaptive design", and when is the "responsive design"? Can you give some examples?
+What is the difference between "desktop first" and "mobile-first"?
+When is it better to use the "desktop first", and when is the "mobile-first"? Can you give some examples?
+What is the difference between "graceful degradation" and "progressive enhancement"?
+What is the practical meaning of using these approaches? Give an example of the organization of each of these approaches.
+Can you give an example of the implementation of each of these approaches?
+What are "noscript", "@supports" used for?
+What is the point to optimize images on the web?
+What is the difference between Lossy and Lossless optimization?
+What is a color profile and why is it important? What color profile to use for the web?
+What is the difference in the characteristics of image compression formats png, jpg, gif? What is an indexed and non-indexed palette, what is the difference?
+What tools do you know to optimize images?
+For what task which image format is better to use?
+What is a progressive/interlaced, baseline? What are the differences? What to use?
+What are the advantages and disadvantages of the PNG8 format? What is the difference between PNG8 and PNG24?
+What is WebP lossless and lossy image format? Which browsers support it?
+Why you would use a <srcset> attribute in an image tag? What is the syntax? Explain the process the browser uses when evaluating the content of this attribute.
+How and when to use <picture> tag? What is the syntax? What problems does it solve? How does the browser behave when evaluating the content of this tag?
+How to use responsive background images in CSS? What is the syntax?
+What is SVG, what is the difference from raster graphics?
+What are the features of SVG? What issues, pitfalls, or drawbacks does SVG have?
+What are the basic elements of SVG (line, form, grouping, text parts, etc.)?
+What are the possibilities of embedding SVG on the page?
+How to transform SVG?
+How to optimize SVG?
+What are the advantages/disadvantages of icon fonts compared to SVG icons?
+ 
+JavaScript Basics
+What types of variables are in JS?
+What's the difference between a variable that is: null, undefined or undeclared? How would you go about checking for any of these states?
+What types in JS (variables of these types) are mutable and immutable? Why is it important to know the difference?
+What is the difference between "==" and "==="? Why is it important to know the difference?
+What is the Symbol data type used for?
+What data structures are in JS?
+What is the difference between var/let/const?
+What is the hoisting of variables? What kinds of "variables" hoist and which not? What value of variables is available to the interpreter after the hoisting?
+What scopes exist in JS?
+Is there any difference in which place to declare variables?
+Which values in JS are available by reference, and which by value? Why is it important?
+What is "strict mode"? What are some of the advantages/disadvantages of using it?
+What are some of the advantages/disadvantages of writing JavaScript code in a language that compiles to JavaScript?
+What is a closure, and how/why would you use one?
+What's a typical use case for anonymous functions?
+Can you give an example of a curry function and why this syntax offers an advantage?
+Explain how this works in JavaScript. What does this keyword indicate in JS?
+Can you give an example of one of the ways that working with this has changed in ES6?
+How to call a function in the context of an object?
+What is context binding? Can you explain Function.prototype.bind?
+Can you explain what Function.call and Function.apply do? What's the notable difference between the two?
+What does this refer to inside a function? Inside an object? Inside an event handler function? Inside an arrow function?
+How to turn a string into an array?
+How to get a substring from a string?
+What are Regular Expressions (RegExp) in JavaScript? What are regex flags?
+How to validate a string using regular expressions?
+How to turn a string into a regular expression?
+What is Unicode, UTF-8, UTF16? What are Unicode surrogate pairs? What are the possible issues with Unicode?
+What is an array? How to create an array? What data types can an array store?
+Does the array guarantee the order of the elements?
+Which array methods modify the original array? Which are not?
+What is "instanceof" for an array and why is that?
+Can you describe the main difference between the Array.forEach() loop and Array.map()methods and why you would pick one versus the other?
+How to create an object in JS? What's the difference between an object and an array in JS?
+How to get all keys of an object? How to get only the own keys of an object?
+How to compare two objects?
+How to clone the object?
+What it does the "in" operator do? What is the problem of using the "for in" loop (the order in different browsers)?
+Explain the difference between mutable and immutable objects. What is an example of an immutable object in JavaScript? What are the pros and cons of immutability?
+How to make an object immutable? How to freeze an object and all its children?
+What language constructions do you use for iterating over object properties and array items?
+What's the difference between host objects and native objects?
+What tools and techniques do you use debugging JavaScript code?
+What types of errors in JS do you know? What is the point of error output?
+What is the order of triggering "try", "catch", "finally"?
+How can you use console methods "log", "warn", "error"? What other console methods do you know?
+How to handle errors in Callbacks/Promises?
+How "throw" operator can be used? What types of errors can be generated? For example, const error = new SyntaxError(message)
+ 
+ 
+JavaScript Advanced
+What ways to reuse functions in JavaScript do you know? What is OOP and why is it needed? What is the practical meaning of this?
+What is encapsulation, inheritance, polymorphism? How to implement that in JS?
+What is the prototypal inheritance, how does it work?
+What is the difference between "functional inheritance" (by Douglas Crockford) and "prototypal inheritance"? Between "prototypal inheritance" and "class inheritance"?
+What is a "function constructor"? What is the "prototype" field?
+How does "__proto__" differ from "constructor.prototype" in JavaScript?
+How to call a function in the context of an object?
+What's the difference between an "attribute" and a "property"?
+What are the pros and cons of extending built-in JavaScript objects?
+What are the differences between ES6 class and ES5 function constructors?
+Why you might want to create static class members?
+What are private class methods and class fields in JS?
+Could you describe where you meet Asynchronous events in JS?
+What is the Event Loop?
+How to work with asynchronous calls in JS? What are callbacks and callback hell?
+What is a promise in JS?
+Explain the difference between synchronous and asynchronous functions.
+What is async-await? What is the difference between "async-await" and "promise"? What are the pros and cons of "async-await"?
+How to combine synchronous and asynchronous code in a "promise"?
+How to implement error handling in asynchronous JS?
+What design patterns in programming do you know? Where are they used? Why they were proposed?
+What methods of organizing scalable code do you know?
+What is Module? What is a Facade? What is Mediator? What for they are?
+What MVC stands for? What is the MV* pattern in JavaScript?
+What is the IIFE and the Pattern Module? What other patterns are often used in JS?
+What is dependency injection?
+What is a singleton?
+What is cache busting?
+What data structures do you know?
+What is a Stack? What is a Queue? What is a Hash Table? What are the pros and cons of them?
+Where are data structures in FrontEnd? In a browser, JS stack machine, etc.
+What is Time Complexity? What is Space Complexity?
+Why should we care about data structures and algorithms in FrontEnd development?
+ 
+ 
+ 
+Web API
+Explain event delegation.
+Inside an event handler, what does "this" refer to? How to detect the target of the event inside an event handler?
+Describe event bubbling. Describe event capturing.
+Describe the phase of the "event". What is stopPropagation / preventDefault? Which events bubble up and which ones don't?
+Can you give examples of blocking events?
+How to handle the return of images from the cache?
+How is "mouseenter" different from "mouseover"?
+What is the order of "key events"?
+Is it a good or a bad idea to have a lot (let's say 1000) of event handlers on a page? Why is that?
+Title all the possible options to attach an event handler to an object and to de-attach one?
+What issues might occur by applying event listeners on the "document" element? In which cases it causes memory leaks and how to avoid that?
+What is {passive: true} parameter in addEventListener for? What is {once: true} parameter in addEventListener for?
+What are the pointer events in CSS?
+What is "Event Loop"? Describe document life cycle events: initialization, loading, unloading.
+What is DOMContentLoaded why is it important? How is document.ready different from DOMContentLoaded?
+How to handle returning the image from the cache? What is the size of the image container until it is loaded already?
+How to add an attribute to a node. How to change its value?
+What are data- attributes good for? What data-attributes were designed for? What can be stored in the data attribute? How can objects and arrays be stored in data-attributes?
+How are element attributes different from node properties? When they match, when can they diverge?
+How to bind an event to elements of which is not in the document, but it will appear soon? Why is binding a handler function to each individual DOM node a bad idea?
+What is the Layout Trashing? What causes an infinite loop of updating the value of properties and its reading (Layout trashing)? What properties of a node have such a feature (issues)?
+What is the difference between the Call Stack and Task Queue?
+What is the Document Object Model? Suppose you don’t have such a model, what options for working with a document do you have then?
+What methods of selecting a document node do you know? How to select HTML comments from the document tree? What is the result of the absence of an HTML element (undefined or null)?
+What is node traversal? When can this be needed? What methods of document traversal do you know?
+Describe the basic terms of the DOM tree (root, node, parent, etc.).
+What can cause memory leaks when working with the DOM?
+How to create and delete a node? Best practices for working with nodes? What is the problem of working with the DOM?
+What optimizing techniques for work with the DOM do you know? What is the Document Fragment? What is "Repaint / Reflow" and why is that important? Which events and actions trigger "Repaint", which "Reflow"? How to debug that?
+Describe the difference between a cookie, sessionStorage and localStorage.
+What is the difference between "local" and "session" storages? What the limitations are for cookies, storage?
+Is it possible to read localStorage from https being on HTTP?
+How to write/read a cookie? How to read/write to Storage?
+What is faster: Cookies or Storage? What data can be stored in cookies, storage?
+What type of storage can use Service Workers?
+What is the same-origin policy stand for? Explain the same-origin policy with regards to JavaScript.
+What does CORS stand for and what issue does it address? In which cases a FE developer might run into CORS?
+What ways to bypass CORS do you know? In the case of CORS, what is blocked, and by what?
+What are HTTP methods? List all HTTP methods that you know, and explain them.
+What is HTTPS? What is SSL? What is TLS? What the difference between SSL and TLS?
+What is HTTP2 (H2)? What is the difference between HTTP1 and HTTP2?
+What is HTTP3? What is the difference between HTTP2 and HTTP3?
+What is Canvas in HTML5? What’s the difference between the <svg> and <canvas> elements?
+How does canvas look like by default? What should we do if we want to specify the border for canvas?
+In order to draw graphics what is the basic thing which is required?
+How to draw a rectangle inside the canvas? What is the difference between fillRect and strokeRect? What does clearRect function do?
+What else we can do other than rectangle in canvas?
+What is faster, draw a page using DOM or Canvas (considering the same amount of elements on the page)? What cons of using Canvas for webpage (accessibility)?
+What is WebGL for? What's the difference between Canvas and WebGL?
+How can we create WebGL Applications by using HTML5 2DCanvas?
+What are the advantages of WebGL? What is OpenGl?
+What are Vertex Shader and its task?
+What is Buffer and what is its type in WebGL?
+What are the drawing modes supported by WebGL?
+What is Scaling in WebGL?
+What audio API are for?
+What is the audio context?
+How to mix channels? How to distort sound?
+When sound is acceptable in the Web?
+What is Worker? What is Web worker? What is a Shared worker? What is a Service Worker? What they are for?
+How to update Service Worker? Does the worker have access to DOM?
+How to send data from the worker to the main JS thread?
+ 
+ 
+Web Accessibility and SEO
+What is SEO in general? What methods of SEO optimization do you know?
+What do the following mean for SEO: title and description, h1 and headings flow, "img" and "alt"?
+How canonical URLs, alternate, rel & prev-next are used in SEO?
+How index, follow, noindex, nofollow is used in SEO?
+What is robots.txt?
+How important are redirects, sitemap, URL rules, and page statuses for SEO?
+cWhat is Web Accessibility? Why is it important? What WCAG means?
+How Web Accessibility relates to SEO?
+What does the acronym POUR stand for? (It is important because they are the guiding principles for structuring and discussing web accessibility issues)
+What images should have to be accessible?
+What is WAI? Describe the Landmark Roles.
+What is the difference between HTML5 structural elements and aria roles?
+What is the contrast from the Web Accessibility point of view? What tools do you know to test it?
+What are the different ways to visually hide content (and make it available only for screen readers)? What is the difference between "display: none", "visibility: hidden", "aria-hidden"?
+How to link an element and a signature to it? How to do that if there is a physical signature, and if it is not?
+How to make the form accessible? What elements can be behind the form tag in what sequence?
+What is a label for? How to link the label with the input?
+What is a "focus"? Why is the "outline: none" considered bad practice? What is the difference between "tabindex = 0" and "tabindex = -1"? What is autofocus? What patterns for working with "focus" do you know?
+What is ARIA? What types of widgets do you know? Explain how ARIA and screenreaders are connected, and how to make a website accessible. How to restore the semantics of the "input" with the help of the "aria"?
+How to represent the HTML element "section" using the landmark roles?
+How does a "figure" relate to "figcaption"?
+What is "longdesc"?
+What are microformats and microdata? What is the difference between them? What they were designed for?
+What tools for microformat and microdata validation do you know? What zones should be marked by microdata in a store?
+What other tools for implementing microdata do you know?
+What are the basic types of a spreadsheet do you know?
+What is the scope? In which case you need a new scope?
+Web Performance
+What are the ways to embed fonts on a page? What are the ways to work with different weights and styles?
+What is the priority of downloading fonts? How and when are fonts loaded? Synchronously, asynchronously, delayed?
+How does preload work with fonts? How to implement it, where is it supported, what does it give and what is its backward compatibility?
+What is the current set of fonts for modern browsers? What font formats are relevant for the web right now? What formats support compression and what don't? 
+Why are so many fonts bad for performance?
+How to declare a custom font so that its different weights and styles are available without specifying a font file?
+What font formats are suitable for which browsers? How is woff different from woff2 (in one word)?
+What is the problem of font inlining, why is it a bad practice? How to optimally provide fonts to the client? What is font-display?
+How CORS affect font loading? What is the problem and what are workarounds?
+What is the Flash of Unstyled Content (FOUC)? How do you avoid FOUC?
+What is FOIT, FOFT? What is the problem with "unstyled", "faux", "invisible" fonts?
+What are the problems of icon fonts (think about Unicode areas, emoji, a11y, loading, rendering)?
+What types of smoothing are there and what could be the problem? How does this affect font metrics?
+What are the problems with custom font metrics? What is wrong with X-height?
+What is faux bold and how to achieve it (synthesized fonts)?
+What are ascender (external elements) and what are ligatures? What open type features are in CSS?
+What font formats Opera mini supports?
+What is the conceptual difference between line-height and baseline? What are the practical implications of that?
+What are the key points for Page load optimization?
+What tools for page load performance analysis do you know? What metrics are?
+What is the major difference between HTTP1 and HTTP2? What are the benefits of switching to the new HTTP2 web protocol? What for HTTP2 is better and what for HTTP1 is better?
+How minimization and obfuscation of data (original JS, HTML, CSS, etc. files) affect page speed load? Why? What's about HTTP2?
+How does the number of JS file connections affect page loading? Why it is not recommended to include JS files in the head of the document? What does it affect?
+In which cases you might need to have JS scripts in the head of the document?
+What is the point to optimize images? What tools do you use to optimize bitmaps? For which purpose which image format would you use?
+Explain CSS sprites, and how you would implement them on a page or site.
+Is it better to use one file or split it into different ones? What are the tools for optimizing files, in particular, concatenation, compression, etc.?
+What is Speculative parsing? The priority of loading in which resources are the highest, which are high, medium, low, and the lowest?
+What are blocking and non-blocking resources?
+Traditionally, why has it been better to serve site assets from multiple domains? What is a CDN and what is the benefit of using one?
+What is DNS lookup and how can that affect the page load speed? What is domain pre-fetching and how does it help with performance?
+What are preload, prerender, prefetch, async, deffer? What are the testing strategies for them?
+What is "lazy loading"? What techniques for lazy loading do you know? What are the advantages and disadvantages of it?
+How to emulate network problems (throttling, package loss, package reordering)?
+What are the differences between Long-Polling, Websockets, and Server-Sent Events?
+What is progressive rendering in HTML?
+Why is it generally a good idea to position CSS <link>s between <head></head> and JS <script>s just before </body>? Do you know any exceptions?
+What is a non-optimized web page?
+What performance analytics tools do you know? What tools would you use to find a performance bug in your code?
+What are some ways you may improve your website's scrolling performance?
+Explain the difference between layout, painting, and compositing.
+What is the problem of having 1000 setTimeout callbacks on the page? Why is that?
+What the problems might be of having 10.000 eventListeners on the page? What about mobile devices?
+What is better for the performance of the webpage "animated gif" or any video (both are the length of the same frames)? Why is that?
+What is gzip? For what it can be used on the web?
+For which data types gzip works best, for which worst. Why is that?
+How are related gzip, naming convention, and CSS property order?
+What is the minimum incompressible amount of data for gzip? What about compressed data compression?
+What effect do minimization and obfuscation have on data compression?
+What is brotli? Which browsers support it?
+What is the difference between gzip and brotli?
+ 
+ 
+Version Control Systems
+What is the difference between GIT, SVN, Mercurial?
+What is git-flow?
+What do the following commands: git ignore, add, commit, pull, push, stash, cherry-pick?
+What does the file status mean: untracked, staged, committed?
+What do "local" and "remote" mean in git? What sense of having remotes in git?
+What sense of having tags in git?
+What "git stash" is used for?
+What does that mean: detached head?
+How would you describe a "bad commit"? What to commit, and what not to commit in git?
+What to do if "merge" fails, how to repeat "merge"?
+What is the difference between merge, pull, fetch?
+What is the difference between rebase, revert, and reset?
+What are "git hooks"? What they are intended to do? How to bypass hooks? How to set hooks?
+What is the purpose of "gitignore", "gitattributes", "gitkeep"?
+What is the difference between git subtree and submodules?
+Why is that important: "end of the line" (EOL) and empty line at "end of file" (EOF)? How does git handle this in different operating systems?
+ 
+ 
+Frontend Tooling
+What is a task runner? What is the place of task runners and the building process in frontend development?
+What is a grunt? How to compile (transpile) SCSS to CSS using grunt?
+What can be done using grunt? How to create a task in grunt?
+What issues are in grunt with the dynamic configuration? What are the problems with FS?
+What is gulp? What is the difference between gulp and grunt?
+How to compile (transpile) SCSS to CSS using gulp?
+What can be done using gulp? How to create a task in gulp? How to create a complex pipeline in gulp?
+What role do asynchrony and threads play in gulp? How to synchronize the execution of the tasks in gulp?
+What is the difference between gulp v3 and gulp v4?
+What is the difference between grunt and npm scripts?
+What is the difference between gulp and npm scripts?
+Is there a difference in writing npm scripts for POSIX (Mac, Linux) and Windows?
+What is a linter in general? What are they for? What do they do?
+What can be linted in styles?
+How to add your own linting rules?
+What is the difference between jslint, jshint, jscs, and eslint?
+Describe the strategies for working with linters. At what stage it is better to include them in the work?
+Describe how to implement linting at different stages (hooks, CI/CD, editor). How to do the inheritance of configuration?
+What is the difference between stylelint and scss-lint?
+What is the difference between opinionated and nonopinionated linting?
+What is the difference between scss-lint and sass-lint?
+What is Prettier?
+What is a webpack? How to bundle js/Scss using webpack?
+What is the difference between webpack and grunt/gulp?
+What is rollup.js? What is the difference between webpack and rollup?
+What is Parcel? What is the difference between webpack and parcel?
+What is a "package manager" in general? What package managers do you know? What is a "package" in general?
+What is npm? How to install a module? How to install a module locally and globally?
+What is "package.json"? What is the difference between "dependencies" and "devDependencies"?
+What is "npm run"? What is its purpose? What was it designed for? What hooks do you know for npm?
+What is "yarn"? What is the difference between npm and yarn?
+What is "bower"? What is the difference between npm and bower?
+What is semantic versioning? What are the alternatives? Why is it important to understand what versioning is?
+What is the LTS version and why is it important?
+Describe the syntax of the management version. What do these prefixes in package.json mean: * major, ^ minor, ~ patch?
+What do you know about security in package management, npm registry? How to lock a version of a packed? Why it might be useful? How to lock version numbers for sub dependency?
+What is mono-repository?
+What is a transpiler?
+What is Babel (babel.js) for in JavaScript (JS)? How is JS developing now?
+What is Typescript (TS)? What is the difference between JS and TS?
+What is browserify? What is the difference between browserify, babel, and TS?
+What is a code compressor? Why do we need to worry about code compression?
+What is the Google Closure Compiler?
+What is prepack?
+What is Rome (romejs)? What is the difference between Rome and all other tools?
+ 
+ 
+Security
+What is the Same-Origin Policy (SOP)? What was it designed for? How to allow and how to block cross-origin access?
+What is the Content Security Policy (CSP)?
+What is Cross-Origin Resource Sharing (CORS)? What properties are allowed via the "window" object for cross-origin access?
+What is Cross-Site Scripting (XSS)? Does the Same-Origin Policy prevent XSS?
+What is Cross-Site Request Forgery (CSRF)?
+Where is safer to store user's sensitive data? Is it secure to store it in cookies, localStorage, etc.? What data can be stored there? Is it possible to store data in Cookies securely?
+What is the difference between GET and POST requests from the security point of view?
+What is the session?
+What is JWT? What security issues with JWT do you know?
+How user images can be used for attack (if a user is allowed to add an image using a tag or add attributes to a tag)? What do you know about SVG and MathML from the security perspective?
+Do you know what is the purpose of the "npm audit"? What other similar resources do you know?
+How to protect 3rd-party scripts from being hijacked? F.e. how to check the consistency of jQuery from CDN that is included via a "script" tag?
+What security issues with frames (iframes) do you know? What is ClickJacking? What do you know about security headers?
