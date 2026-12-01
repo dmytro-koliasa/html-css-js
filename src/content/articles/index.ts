@@ -78,6 +78,18 @@ import { cssBemNotations } from "./css/bem-notations";
 import { cssBemModifiers } from "./css/bem-modifiers";
 import { cssBemEncapsulation } from "./css/bem-encapsulation";
 import { cssBemTreeLevels } from "./css/bem-tree-levels";
+import { cssAnimationUx } from "./css/animation-ux";
+import { cssCssVsJsAnimation } from "./css/css-vs-js-animation";
+import { cssTransitionVsAnimation } from "./css/transition-vs-animation";
+import { cssAnimationOptimization } from "./css/animation-optimization";
+import { cssAnimatablePropertiesFlip } from "./css/animatable-properties-flip";
+import { cssCompositeLayers } from "./css/composite-layers";
+import { cssAnimationPerformance } from "./css/animation-performance";
+import { cssWillChange } from "./css/will-change";
+import { cssRenderingPipeline } from "./css/rendering-pipeline";
+import { cssTransformOverrides } from "./css/transform-overrides";
+import { cssTransformMatrix } from "./css/transform-matrix";
+import { cssSvgAnimation } from "./css/svg-animation";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -165,6 +177,18 @@ export const categories: Category[] = [
       cssBemModifiers,
       cssBemEncapsulation,
       cssBemTreeLevels,
+      cssAnimationUx,
+      cssCssVsJsAnimation,
+      cssTransitionVsAnimation,
+      cssAnimationOptimization,
+      cssAnimatablePropertiesFlip,
+      cssCompositeLayers,
+      cssAnimationPerformance,
+      cssWillChange,
+      cssRenderingPipeline,
+      cssTransformOverrides,
+      cssTransformMatrix,
+      cssSvgAnimation,
     ],
   },
   { slug: "css-processing", title: "CSS Pre and Post Processing", articles: [] },
