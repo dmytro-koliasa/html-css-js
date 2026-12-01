@@ -1,16 +1,27 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import AccordionSection from "@/components/AccordionSection";
+import { useActiveArticle } from "@/hooks/useActiveArticle";
 import type { ArticleData } from "@/content/types";
 
 type Props = {
-  items: Pick<ArticleData, "id" | "title">[];
+  /** Адрес открытой страницы раздела */
+  currentHref: string;
+  sections: {
+    title: string;
+    href: string;
+    items: Pick<ArticleData, "id" | "title">[];
+  }[];
 };
 
 // На широком экране меню видно всегда, на узком открывается кнопкой
-export default function Sidebar({ items }: Props) {
+export default function Sidebar({ currentHref, sections }: Props) {
   const [isOpen, setIsOpen] = useState(false);
   const close = () => setIsOpen(false);
+  // следим только за статьями открытой страницы
+  const currentItems = sections.find((section) => section.href === currentHref)?.items ?? [];
+  const activeId = useActiveArticle(currentItems.map((item) => item.id));
 
   useEffect(() => {
     if (!isOpen) return;
@@ -41,15 +52,49 @@ export default function Sidebar({ items }: Props) {
           <h2 className="sidebar__title">Menu</h2>
         </header>
         <nav className="sidebar__menu-wrap">
-          <ul className="sidebar__menu-list">
-            {items.map(({ id, title }) => (
-              <li key={id} className="sidebar__menu-item">
-                <a href={`#${id}`} className="sidebar__menu-link" onClick={close}>
-                  {title}
-                </a>
-              </li>
-            ))}
-          </ul>
+          {sections.map((section) => {
+            const isCurrent = section.href === currentHref;
+
+            return (
+              <AccordionSection
+                key={section.title}
+                title={section.title}
+                group="menu"
+                defaultOpen={isCurrent}
+                active={isCurrent && section.items.length > 0}
+              >
+                {section.items.length ? (
+                  <ul className="sidebar__menu-list">
+                    {section.items.map(({ id, title }) => {
+                      const isActive = isCurrent && id === activeId;
+                      return (
+                        <li
+                          key={id}
+                          className={
+                            isActive
+                              ? "sidebar__menu-item sidebar__menu-item_active"
+                              : "sidebar__menu-item"
+                          }
+                        >
+                          {/* обычные ссылки: с next/link кнопка «Назад» ломалась после перехода по якорю */}
+                          <a
+                            href={isCurrent ? `#${id}` : `${section.href}#${id}`}
+                            className="sidebar__menu-link"
+                            aria-current={isActive ? "location" : undefined}
+                            onClick={close}
+                          >
+                            {title}
+                          </a>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                ) : (
+                  <p className="sidebar__empty">Пока нет вопросов</p>
+                )}
+              </AccordionSection>
+            );
+          })}
         </nav>
       </aside>
     </>

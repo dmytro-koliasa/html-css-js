@@ -8,7 +8,8 @@
   background-color: #f0f0f0;
   color: #414141;
   font-weight: bold;
-  overflow-x: auto; // длинные строки прокручиваются внутри блока
+  white-space: pre-wrap; // длинные строки переносятся по ширине блока
+  overflow-wrap: anywhere; // в том числе слова, которые не помещаются целиком
 
   @include mobile {
     padding: 14px 12px;
@@ -17,6 +18,25 @@
     code {
       font-size: inherit;
     }
+  }
+
+  // Перенесённая часть строки выравнивается по её отступу и сдвигается ещё на 2 символа
+  &__line {
+    // предел 40% не даёт глубоким отступам занять узкий экран
+    --offset: min(calc(var(--indent) * 1ch), 40%);
+
+    display: block;
+    position: relative;
+    padding-left: calc(var(--offset) + 2ch);
+    text-indent: -2ch;
+  }
+
+  // Пробелы отступа остаются в тексте (для копирования), но место задаёт padding строки
+  &__indent {
+    position: absolute;
+    left: 0;
+    text-indent: 0;
+    white-space: pre;
   }
 
   &__token {

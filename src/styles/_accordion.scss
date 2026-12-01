@@ -1,0 +1,69 @@
+@use "variables" as *;
+
+.accordion {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  interpolate-size: allow-keywords; // разрешает анимировать высоту до auto
+
+  &__title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-family: $custom-font-family;
+    font-size: 19px;
+    letter-spacing: 1.05px;
+
+    // стандартный треугольник заменён стрелкой справа
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::after {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-right: 2px solid;
+      border-bottom: 2px solid;
+      transform: rotate(45deg);
+      transition: transform 0.3s ease;
+    }
+
+    &:hover {
+      background-color: rgba(255, 255, 255, 0.05);
+    }
+
+    &:focus-visible {
+      outline: 2px solid $base-blue-color;
+      outline-offset: -2px;
+    }
+  }
+
+  // стрелка наследует цвет заголовка
+  .sidebar &_active &__title {
+    color: $base-blue-light;
+  }
+
+  &[open] &__title::after {
+    transform: rotate(225deg);
+  }
+
+  // Плавное раскрытие там, где браузер это умеет; в остальных раздел открывается сразу
+  &::details-content {
+    height: 0;
+    overflow: hidden;
+    transition:
+      height 0.3s ease,
+      content-visibility 0.3s allow-discrete;
+  }
+
+  &[open]::details-content {
+    height: auto;
+  }
+}
+
+// `.sidebar *` обнуляет отступы, поэтому здесь селектор из двух классов
+.sidebar .accordion__title {
+  padding: 14px 20px;
+}

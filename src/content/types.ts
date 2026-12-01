@@ -8,3 +8,10 @@ export type ArticleData = {
   /** Разделы статьи (без блока ссылок) */
   Body: ComponentType;
 };
+
+export type Category = {
+  /** Часть адреса страницы раздела */
+  slug: string;
+  title: string;
+  articles: ArticleData[];
+};

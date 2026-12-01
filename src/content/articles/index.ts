@@ -6,16 +6,100 @@ import { elementqueryselector } from "./elementqueryselector";
 import { nodelist } from "./nodelist";
 import { htmlcollection } from "./htmlcollection";
 import { xmlhttprequest } from "./xmlhttprequest";
-import type { ArticleData } from "../types";
+import { w3cWhatwg } from "./html/w3c-whatwg";
+import { doctype } from "./html/doctype";
+import { dtd } from "./html/dtd";
+import { htmlVersions } from "./html/html-versions";
+import { validator } from "./html/validator";
+import { validCode } from "./html/valid-code";
+import { html5VsXhtml } from "./html/html5-vs-xhtml";
+import { optionalTags } from "./html/optional-tags";
+import { headContent } from "./html/head-content";
+import { scriptAsyncDefer } from "./html/script-async-defer";
+import { multilingual } from "./html/multilingual";
+import { customElementsArticle } from "./html/custom-elements";
+import { htmlSemantics } from "./html/html-semantics";
+import { listsAndBlocks } from "./html/lists-and-blocks";
+import { structuralVsText } from "./html/structural-vs-text";
+import { divInP } from "./html/div-in-p";
+import { headings } from "./html/headings";
+import { figure } from "./html/figure";
+import { semanticAttributes } from "./html/semantic-attributes";
+import { replacedElements } from "./html/replaced-elements";
+import { presentational } from "./html/presentational";
+import { tablesAndForms } from "./html/tables-and-forms";
+import { tableStructure } from "./html/table-structure";
+import { tableScope } from "./html/table-scope";
+import { tableCol } from "./html/table-col";
+import { fieldsetLabel } from "./html/fieldset-label";
+import { html5Platform } from "./html/html5-platform";
+import { structuralElements } from "./html/structural-elements";
+import { hgroup } from "./html/hgroup";
+import type { Category } from "../types";
 
-// Порядок здесь = порядок статей на странице и пунктов в меню
-export const articles: ArticleData[] = [
-  inputVsButton,
-  queryselectorall,
-  elementqueryselectorall,
-  queryselector,
-  elementqueryselector,
-  nodelist,
-  htmlcollection,
-  xmlhttprequest,
+// Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
+export const categories: Category[] = [
+  {
+    slug: "html",
+    title: "HTML",
+    articles: [
+      inputVsButton,
+      w3cWhatwg,
+      doctype,
+      dtd,
+      htmlVersions,
+      validator,
+      validCode,
+      html5VsXhtml,
+      optionalTags,
+      headContent,
+      scriptAsyncDefer,
+      multilingual,
+      customElementsArticle,
+      htmlSemantics,
+      listsAndBlocks,
+      structuralVsText,
+      divInP,
+      headings,
+      figure,
+      semanticAttributes,
+      replacedElements,
+      presentational,
+      tablesAndForms,
+      tableStructure,
+      tableScope,
+      tableCol,
+      fieldsetLabel,
+      html5Platform,
+      structuralElements,
+      hgroup,
+    ],
+  },
+  { slug: "css", title: "CSS", articles: [] },
+  { slug: "css-processing", title: "CSS Pre and Post Processing", articles: [] },
+  { slug: "responsive-design", title: "Responsive Design", articles: [] },
+  {
+    slug: "javascript-basics",
+    title: "JavaScript Basics",
+    articles: [
+      queryselectorall,
+      elementqueryselectorall,
+      queryselector,
+      elementqueryselector,
+      nodelist,
+      htmlcollection,
+      xmlhttprequest,
+    ],
+  },
+  { slug: "javascript-advanced", title: "JavaScript Advanced", articles: [] },
+  { slug: "web-api", title: "Web API", articles: [] },
+  { slug: "accessibility-seo", title: "Web Accessibility and SEO", articles: [] },
+  { slug: "web-performance", title: "Web Performance", articles: [] },
+  { slug: "version-control", title: "Version Control Systems", articles: [] },
+  { slug: "frontend-tooling", title: "Frontend Tooling", articles: [] },
+  { slug: "security", title: "Security", articles: [] },
 ];
+
+// Первый раздел открывается на главной странице
+export const categoryHref = ({ slug }: Category) =>
+  slug === categories[0].slug ? "/" : `/${slug}/`;
