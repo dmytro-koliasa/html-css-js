@@ -143,6 +143,24 @@ import { responsiveDesignAdaptiveVsResponsive } from "./responsive-design/adapti
 import { responsiveDesignMobileFirstVsDesktopFirst } from "./responsive-design/mobile-first-vs-desktop-first";
 import { responsiveDesignDegradationVsEnhancement } from "./responsive-design/degradation-vs-enhancement";
 import { responsiveDesignNoscriptSupports } from "./responsive-design/noscript-supports";
+import { responsiveDesignImageOptimization } from "./responsive-design/image-optimization";
+import { responsiveDesignLossyLossless } from "./responsive-design/lossy-lossless";
+import { responsiveDesignColorProfile } from "./responsive-design/color-profile";
+import { responsiveDesignImageFormats } from "./responsive-design/image-formats";
+import { responsiveDesignImageTools } from "./responsive-design/image-tools";
+import { responsiveDesignProgressiveBaseline } from "./responsive-design/progressive-baseline";
+import { responsiveDesignPng8Png24 } from "./responsive-design/png8-png24";
+import { responsiveDesignWebp } from "./responsive-design/webp";
+import { responsiveDesignSrcset } from "./responsive-design/srcset";
+import { responsiveDesignPicture } from "./responsive-design/picture";
+import { responsiveDesignResponsiveBackground } from "./responsive-design/responsive-background";
+import { responsiveDesignSvgVsRaster } from "./responsive-design/svg-vs-raster";
+import { responsiveDesignSvgFeatures } from "./responsive-design/svg-features";
+import { responsiveDesignSvgElements } from "./responsive-design/svg-elements";
+import { responsiveDesignSvgEmbedding } from "./responsive-design/svg-embedding";
+import { responsiveDesignSvgTransform } from "./responsive-design/svg-transform";
+import { responsiveDesignSvgOptimize } from "./responsive-design/svg-optimize";
+import { responsiveDesignIconFontsVsSvg } from "./responsive-design/icon-fonts-vs-svg";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -307,6 +325,24 @@ export const categories: Category[] = [
       responsiveDesignMobileFirstVsDesktopFirst,
       responsiveDesignDegradationVsEnhancement,
       responsiveDesignNoscriptSupports,
+      responsiveDesignImageOptimization,
+      responsiveDesignLossyLossless,
+      responsiveDesignColorProfile,
+      responsiveDesignImageFormats,
+      responsiveDesignImageTools,
+      responsiveDesignProgressiveBaseline,
+      responsiveDesignPng8Png24,
+      responsiveDesignWebp,
+      responsiveDesignSrcset,
+      responsiveDesignPicture,
+      responsiveDesignResponsiveBackground,
+      responsiveDesignSvgVsRaster,
+      responsiveDesignSvgFeatures,
+      responsiveDesignSvgElements,
+      responsiveDesignSvgEmbedding,
+      responsiveDesignSvgTransform,
+      responsiveDesignSvgOptimize,
+      responsiveDesignIconFontsVsSvg,
     ],
   },
   {
