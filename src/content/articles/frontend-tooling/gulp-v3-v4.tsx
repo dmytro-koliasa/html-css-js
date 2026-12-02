@@ -21,8 +21,8 @@ function Body() {
           <strong>Undertaker</strong> и <strong>vinyl-fs</strong>.
         </Text>
         <Text>
-          <strong>Gulp 5</strong> добавил, например, поддержку ESM и сохранение двоичных файлов без
-          порчи.
+          <strong>Gulp 5</strong> добавил, например, поддержку ESM (файл gulpfile.mjs) и убрал
+          поддержку Node.js старше 10.13.
         </Text>
         <Text>
           <strong>Миграция:</strong> список зависимостей заменить композицией series и parallel.

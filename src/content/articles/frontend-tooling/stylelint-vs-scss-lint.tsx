@@ -13,8 +13,9 @@ function Body() {
           конфиги, автоисправление. <strong>Активно развивается.</strong>
         </Text>
         <Text>
-          <strong>scss-lint:</strong> линтер для SCSS на <strong>Ruby</strong>. Его автор{" "}
-          <strong>объявил проект устаревшим</strong> и рекомендует stylelint.
+          <strong>scss-lint:</strong> линтер для SCSS на <strong>Ruby</strong>. Его авторы пишут,
+          что команда Sass перешла на Dart и Ruby-версия <strong>больше не развивается</strong>, и
+          рекомендуют stylelint.
         </Text>
         <Text>
           <strong>sass-lint:</strong> линтер на <strong>Node.js</strong> для Sass и SCSS. Развитие{" "}

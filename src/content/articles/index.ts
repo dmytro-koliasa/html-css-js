@@ -391,6 +391,28 @@ import { frontendToolingLinterIntegration } from "./frontend-tooling/linter-inte
 import { frontendToolingStylelintVsScssLint } from "./frontend-tooling/stylelint-vs-scss-lint";
 import { frontendToolingOpinionatedLinting } from "./frontend-tooling/opinionated-linting";
 import { frontendToolingPrettier } from "./frontend-tooling/prettier";
+import { frontendToolingWebpack } from "./frontend-tooling/webpack";
+import { frontendToolingWebpackVsTaskRunners } from "./frontend-tooling/webpack-vs-task-runners";
+import { frontendToolingRollup } from "./frontend-tooling/rollup";
+import { frontendToolingParcel } from "./frontend-tooling/parcel";
+import { frontendToolingPackageManager } from "./frontend-tooling/package-manager";
+import { frontendToolingNpmInstall } from "./frontend-tooling/npm-install";
+import { frontendToolingPackageJson } from "./frontend-tooling/package-json";
+import { frontendToolingNpmRunHooks } from "./frontend-tooling/npm-run-hooks";
+import { frontendToolingYarn } from "./frontend-tooling/yarn";
+import { frontendToolingBower } from "./frontend-tooling/bower";
+import { frontendToolingSemver } from "./frontend-tooling/semver";
+import { frontendToolingLts } from "./frontend-tooling/lts";
+import { frontendToolingPackageSecurity } from "./frontend-tooling/package-security";
+import { frontendToolingMonorepo } from "./frontend-tooling/monorepo";
+import { frontendToolingTranspiler } from "./frontend-tooling/transpiler";
+import { frontendToolingBabel } from "./frontend-tooling/babel";
+import { frontendToolingTypescript } from "./frontend-tooling/typescript";
+import { frontendToolingBrowserify } from "./frontend-tooling/browserify";
+import { frontendToolingMinifier } from "./frontend-tooling/minifier";
+import { frontendToolingClosureCompiler } from "./frontend-tooling/closure-compiler";
+import { frontendToolingPrepack } from "./frontend-tooling/prepack";
+import { frontendToolingRome } from "./frontend-tooling/rome";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -852,6 +874,28 @@ export const categories: Category[] = [
       frontendToolingStylelintVsScssLint,
       frontendToolingOpinionatedLinting,
       frontendToolingPrettier,
+      frontendToolingWebpack,
+      frontendToolingWebpackVsTaskRunners,
+      frontendToolingRollup,
+      frontendToolingParcel,
+      frontendToolingPackageManager,
+      frontendToolingNpmInstall,
+      frontendToolingPackageJson,
+      frontendToolingNpmRunHooks,
+      frontendToolingYarn,
+      frontendToolingBower,
+      frontendToolingSemver,
+      frontendToolingLts,
+      frontendToolingPackageSecurity,
+      frontendToolingMonorepo,
+      frontendToolingTranspiler,
+      frontendToolingBabel,
+      frontendToolingTypescript,
+      frontendToolingBrowserify,
+      frontendToolingMinifier,
+      frontendToolingClosureCompiler,
+      frontendToolingPrepack,
+      frontendToolingRome,
     ],
   },
   { slug: "security", title: "Security", articles: [] },
