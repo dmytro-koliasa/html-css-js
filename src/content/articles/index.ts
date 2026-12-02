@@ -355,6 +355,22 @@ import { webPerformanceGzipLimits } from "./web-performance/gzip-limits";
 import { webPerformanceMinifyAndCompression } from "./web-performance/minify-and-compression";
 import { webPerformanceBrotli } from "./web-performance/brotli";
 import { webPerformanceGzipVsBrotli } from "./web-performance/gzip-vs-brotli";
+import { versionControlGitSvnMercurial } from "./version-control/git-svn-mercurial";
+import { versionControlGitFlow } from "./version-control/git-flow";
+import { versionControlGitCommands } from "./version-control/git-commands";
+import { versionControlGitFileStates } from "./version-control/git-file-states";
+import { versionControlGitLocalRemote } from "./version-control/git-local-remote";
+import { versionControlGitTags } from "./version-control/git-tags";
+import { versionControlGitStash } from "./version-control/git-stash";
+import { versionControlDetachedHead } from "./version-control/detached-head";
+import { versionControlBadCommit } from "./version-control/bad-commit";
+import { versionControlGitMergeConflict } from "./version-control/git-merge-conflict";
+import { versionControlMergePullFetch } from "./version-control/merge-pull-fetch";
+import { versionControlRebaseRevertReset } from "./version-control/rebase-revert-reset";
+import { versionControlGitHooks } from "./version-control/git-hooks";
+import { versionControlGitignoreAttributesKeep } from "./version-control/gitignore-attributes-keep";
+import { versionControlSubtreeSubmodule } from "./version-control/subtree-submodule";
+import { versionControlGitEolEof } from "./version-control/git-eol-eof";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -770,7 +786,28 @@ export const categories: Category[] = [
       webPerformanceGzipVsBrotli,
     ],
   },
-  { slug: "version-control", title: "Version Control Systems", articles: [] },
+  {
+    slug: "version-control",
+    title: "Version Control Systems",
+    articles: [
+      versionControlGitSvnMercurial,
+      versionControlGitFlow,
+      versionControlGitCommands,
+      versionControlGitFileStates,
+      versionControlGitLocalRemote,
+      versionControlGitTags,
+      versionControlGitStash,
+      versionControlDetachedHead,
+      versionControlBadCommit,
+      versionControlGitMergeConflict,
+      versionControlMergePullFetch,
+      versionControlRebaseRevertReset,
+      versionControlGitHooks,
+      versionControlGitignoreAttributesKeep,
+      versionControlSubtreeSubmodule,
+      versionControlGitEolEof,
+    ],
+  },
   { slug: "frontend-tooling", title: "Frontend Tooling", articles: [] },
   { slug: "security", title: "Security", articles: [] },
 ];
