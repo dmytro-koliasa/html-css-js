@@ -413,6 +413,19 @@ import { frontendToolingMinifier } from "./frontend-tooling/minifier";
 import { frontendToolingClosureCompiler } from "./frontend-tooling/closure-compiler";
 import { frontendToolingPrepack } from "./frontend-tooling/prepack";
 import { frontendToolingRome } from "./frontend-tooling/rome";
+import { securitySopAllowBlock } from "./security/sop-allow-block";
+import { securityCsp } from "./security/csp";
+import { securityWindowCrossOrigin } from "./security/window-cross-origin";
+import { securityXss } from "./security/xss";
+import { securityCsrf } from "./security/csrf";
+import { securitySensitiveDataStorage } from "./security/sensitive-data-storage";
+import { securityGetPostSecurity } from "./security/get-post-security";
+import { securitySession } from "./security/session";
+import { securityJwt } from "./security/jwt";
+import { securityImageSvgAttacks } from "./security/image-svg-attacks";
+import { securityNpmAuditTools } from "./security/npm-audit-tools";
+import { securitySriThirdParty } from "./security/sri-third-party";
+import { securityClickjackingIframes } from "./security/clickjacking-iframes";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -898,7 +911,25 @@ export const categories: Category[] = [
       frontendToolingRome,
     ],
   },
-  { slug: "security", title: "Security", articles: [] },
+  {
+    slug: "security",
+    title: "Security",
+    articles: [
+      securitySopAllowBlock,
+      securityCsp,
+      securityWindowCrossOrigin,
+      securityXss,
+      securityCsrf,
+      securitySensitiveDataStorage,
+      securityGetPostSecurity,
+      securitySession,
+      securityJwt,
+      securityImageSvgAttacks,
+      securityNpmAuditTools,
+      securitySriThirdParty,
+      securityClickjackingIframes,
+    ],
+  },
 ];
 
 // Первый раздел открывается на главной странице

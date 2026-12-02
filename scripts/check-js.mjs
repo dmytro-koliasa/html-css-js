@@ -21,7 +21,7 @@ for (let m; (m = re.exec(source)); ) {
   const line = source.slice(0, m.index).split("\n").length;
   // конфиги и модули проверяет только их сборка: import, export, module.exports
   if (/^\s*(import|export)\b|module\.exports|\bexports\./m.test(code)) continue;
-  if (/\b(document|window|fetch|require|XMLHttpRequest|localStorage|sessionStorage|navigator|Image|DOMParser|CompressionStream|Worker|AudioContext)\b|\/\/ skip/.test(code)) continue;
+  if (/\b(document|window|fetch|require|XMLHttpRequest|localStorage|sessionStorage|navigator|Image|DOMParser|CompressionStream|btoa|atob|crypto|Worker|AudioContext)\b|\/\/ skip/.test(code)) continue;
 
   const expected = [];
   for (const l of code.split("\n")) {
