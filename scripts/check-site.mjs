@@ -6,7 +6,7 @@ import http from "node:http";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { spawn, spawnSync } from "node:child_process";
+import { spawn } from "node:child_process";
 
 const edge = process.env.BROWSER || "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
 const types = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".woff2": "font/woff2" };
@@ -88,16 +88,25 @@ server.close();
 if (process.argv.includes("--links")) {
   // системный curl использует хранилище сертификатов Windows
   const curl = process.platform === "win32" ? "C:/Windows/System32/curl.exe" : "curl";
-  for (const url of links) {
-    // сбои бывают временными (503, таймаут), поэтому до трёх попыток
-    let status;
-    for (let attempt = 0; attempt < 3 && status !== "200"; attempt++) {
+  const status = (url) =>
+    new Promise((resolve) => {
+      const child = spawn(curl, ["-s", "-L", "-o", os.devNull, "-w", "%{http_code}", "--max-time", "45", url]);
+      let out = "";
+      child.stdout.on("data", (d) => (out += d));
+      child.on("close", () => resolve(out || "no response"));
+      child.on("error", () => resolve("no response"));
+    });
+  // сбои бывают временными (503, таймаут), поэтому до трёх попыток; проверяем параллельно
+  const check = async (url) => {
+    let result;
+    for (let attempt = 0; attempt < 3 && result !== "200"; attempt++) {
       if (attempt) await sleep(3000);
-      const r = spawnSync(curl, ["-s", "-L", "-o", os.devNull, "-w", "%{http_code}", "--max-time", "30", url], { encoding: "utf8" });
-      status = r.stdout || "no response";
+      result = await status(url);
     }
-    if (status !== "200") problems.push(`link ${status} ${url}`);
-  }
+    if (result !== "200") problems.push(`link ${result} ${url}`);
+  };
+  const queue = [...links];
+  await Promise.all(Array.from({ length: 12 }, async () => { for (let url; (url = queue.pop()); ) await check(url); }));
   console.log(links.size, "links checked");
 }
 

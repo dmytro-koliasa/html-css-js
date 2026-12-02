@@ -261,6 +261,17 @@ import { webApiDomMemoryLeaks } from "./web-api/dom-memory-leaks";
 import { webApiCreateDeleteNodes } from "./web-api/create-delete-nodes";
 import { webApiDomOptimization } from "./web-api/dom-optimization";
 import { webApiRepaintReflow } from "./web-api/repaint-reflow";
+import { webApiWebStorageCompare } from "./web-api/web-storage-compare";
+import { webApiStorageUsage } from "./web-api/storage-usage";
+import { webApiStorageHttpsHttp } from "./web-api/storage-https-http";
+import { webApiServiceWorkerStorage } from "./web-api/service-worker-storage";
+import { webApiSameOriginPolicy } from "./web-api/same-origin-policy";
+import { webApiCors } from "./web-api/cors";
+import { webApiCorsBypass } from "./web-api/cors-bypass";
+import { webApiHttpMethods } from "./web-api/http-methods";
+import { webApiHttpsSslTls } from "./web-api/https-ssl-tls";
+import { webApiHttp1VsHttp2 } from "./web-api/http1-vs-http2";
+import { webApiHttp2VsHttp3 } from "./web-api/http2-vs-http3";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -568,6 +579,17 @@ export const categories: Category[] = [
       webApiCreateDeleteNodes,
       webApiDomOptimization,
       webApiRepaintReflow,
+      webApiWebStorageCompare,
+      webApiStorageUsage,
+      webApiStorageHttpsHttp,
+      webApiServiceWorkerStorage,
+      webApiSameOriginPolicy,
+      webApiCors,
+      webApiCorsBypass,
+      webApiHttpMethods,
+      webApiHttpsSslTls,
+      webApiHttp1VsHttp2,
+      webApiHttp2VsHttp3,
     ],
   },
   { slug: "accessibility-seo", title: "Web Accessibility and SEO", articles: [] },
