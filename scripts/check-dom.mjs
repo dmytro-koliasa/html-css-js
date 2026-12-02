@@ -29,7 +29,7 @@ for (let m; (m = re.exec(source)); ) {
   if (lang === "html") fixture = code;
   if (!/^(js|javascript)$/.test(lang)) continue;
   if (/\/\/ skip/.test(code)) continue;
-  if (!/\b(document|window|localStorage|sessionStorage|navigator|location|history|Worker|AudioContext|requestAnimationFrame|getComputedStyle|Image|DOMParser)\b/.test(code)) continue;
+  if (!/\b(document|window|localStorage|sessionStorage|navigator|location|history|Worker|AudioContext|requestAnimationFrame|getComputedStyle|Image|DOMParser|CompressionStream)\b/.test(code)) continue;
   const line = source.slice(0, m.index).split("\n").length;
   const expected = [];
   for (const l of code.split("\n")) {

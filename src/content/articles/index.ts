@@ -346,6 +346,15 @@ import { webPerformancePollingWebsocketSse } from "./web-performance/polling-web
 import { webPerformanceProgressiveRendering } from "./web-performance/progressive-rendering";
 import { webPerformanceNonOptimizedPage } from "./web-performance/non-optimized-page";
 import { webPerformanceScrollPerformance } from "./web-performance/scroll-performance";
+import { webPerformanceManyTimersListeners } from "./web-performance/many-timers-listeners";
+import { webPerformanceGifVsVideo } from "./web-performance/gif-vs-video";
+import { webPerformanceGzip } from "./web-performance/gzip";
+import { webPerformanceGzipDataTypes } from "./web-performance/gzip-data-types";
+import { webPerformanceGzipNamingCss } from "./web-performance/gzip-naming-css";
+import { webPerformanceGzipLimits } from "./web-performance/gzip-limits";
+import { webPerformanceMinifyAndCompression } from "./web-performance/minify-and-compression";
+import { webPerformanceBrotli } from "./web-performance/brotli";
+import { webPerformanceGzipVsBrotli } from "./web-performance/gzip-vs-brotli";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -750,6 +759,15 @@ export const categories: Category[] = [
       webPerformanceProgressiveRendering,
       webPerformanceNonOptimizedPage,
       webPerformanceScrollPerformance,
+      webPerformanceManyTimersListeners,
+      webPerformanceGifVsVideo,
+      webPerformanceGzip,
+      webPerformanceGzipDataTypes,
+      webPerformanceGzipNamingCss,
+      webPerformanceGzipLimits,
+      webPerformanceMinifyAndCompression,
+      webPerformanceBrotli,
+      webPerformanceGzipVsBrotli,
     ],
   },
   { slug: "version-control", title: "Version Control Systems", articles: [] },
