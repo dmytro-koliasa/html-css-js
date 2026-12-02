@@ -289,6 +289,31 @@ import { webApiSoundOnWeb } from "./web-api/sound-on-web";
 import { webApiWorkers } from "./web-api/workers";
 import { webApiServiceWorkerUpdate } from "./web-api/service-worker-update";
 import { webApiWorkerMessaging } from "./web-api/worker-messaging";
+import { accessibilitySeoSeoBasics } from "./accessibility-seo/seo-basics";
+import { accessibilitySeoSeoTitleHeadingsAlt } from "./accessibility-seo/seo-title-headings-alt";
+import { accessibilitySeoSeoCanonicalAlternate } from "./accessibility-seo/seo-canonical-alternate";
+import { accessibilitySeoSeoRobotsMeta } from "./accessibility-seo/seo-robots-meta";
+import { accessibilitySeoRobotsTxt } from "./accessibility-seo/robots-txt";
+import { accessibilitySeoSeoTechnical } from "./accessibility-seo/seo-technical";
+import { accessibilitySeoWebAccessibilityWcag } from "./accessibility-seo/web-accessibility-wcag";
+import { accessibilitySeoA11yAndSeo } from "./accessibility-seo/a11y-and-seo";
+import { accessibilitySeoPour } from "./accessibility-seo/pour";
+import { accessibilitySeoAccessibleImages } from "./accessibility-seo/accessible-images";
+import { accessibilitySeoWaiLandmarks } from "./accessibility-seo/wai-landmarks";
+import { accessibilitySeoHtml5VsAriaRoles } from "./accessibility-seo/html5-vs-aria-roles";
+import { accessibilitySeoColorContrast } from "./accessibility-seo/color-contrast";
+import { accessibilitySeoHideContent } from "./accessibility-seo/hide-content";
+import { accessibilitySeoAccessibleName } from "./accessibility-seo/accessible-name";
+import { accessibilitySeoAccessibleForms } from "./accessibility-seo/accessible-forms";
+import { accessibilitySeoLabelPurpose } from "./accessibility-seo/label-purpose";
+import { accessibilitySeoFocusManagement } from "./accessibility-seo/focus-management";
+import { accessibilitySeoAriaBasics } from "./accessibility-seo/aria-basics";
+import { accessibilitySeoSectionLandmark } from "./accessibility-seo/section-landmark";
+import { accessibilitySeoFigureFigcaption } from "./accessibility-seo/figure-figcaption";
+import { accessibilitySeoLongdesc } from "./accessibility-seo/longdesc";
+import { accessibilitySeoMicrodataMicroformats } from "./accessibility-seo/microdata-microformats";
+import { accessibilitySeoMicrodataTools } from "./accessibility-seo/microdata-tools";
+import { accessibilitySeoAccessibleTables } from "./accessibility-seo/accessible-tables";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -626,7 +651,37 @@ export const categories: Category[] = [
       webApiWorkerMessaging,
     ],
   },
-  { slug: "accessibility-seo", title: "Web Accessibility and SEO", articles: [] },
+  {
+    slug: "accessibility-seo",
+    title: "Web Accessibility and SEO",
+    articles: [
+      accessibilitySeoSeoBasics,
+      accessibilitySeoSeoTitleHeadingsAlt,
+      accessibilitySeoSeoCanonicalAlternate,
+      accessibilitySeoSeoRobotsMeta,
+      accessibilitySeoRobotsTxt,
+      accessibilitySeoSeoTechnical,
+      accessibilitySeoWebAccessibilityWcag,
+      accessibilitySeoA11yAndSeo,
+      accessibilitySeoPour,
+      accessibilitySeoAccessibleImages,
+      accessibilitySeoWaiLandmarks,
+      accessibilitySeoHtml5VsAriaRoles,
+      accessibilitySeoColorContrast,
+      accessibilitySeoHideContent,
+      accessibilitySeoAccessibleName,
+      accessibilitySeoAccessibleForms,
+      accessibilitySeoLabelPurpose,
+      accessibilitySeoFocusManagement,
+      accessibilitySeoAriaBasics,
+      accessibilitySeoSectionLandmark,
+      accessibilitySeoFigureFigcaption,
+      accessibilitySeoLongdesc,
+      accessibilitySeoMicrodataMicroformats,
+      accessibilitySeoMicrodataTools,
+      accessibilitySeoAccessibleTables,
+    ],
+  },
   { slug: "web-performance", title: "Web Performance", articles: [] },
   { slug: "version-control", title: "Version Control Systems", articles: [] },
   { slug: "frontend-tooling", title: "Frontend Tooling", articles: [] },
