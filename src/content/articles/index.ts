@@ -328,6 +328,24 @@ import { webPerformanceFontSmoothing } from "./web-performance/font-smoothing";
 import { webPerformanceFontMetrics } from "./web-performance/font-metrics";
 import { webPerformanceFauxBold } from "./web-performance/faux-bold";
 import { webPerformanceOpentypeLigatures } from "./web-performance/opentype-ligatures";
+import { webPerformancePageLoadKeyPoints } from "./web-performance/page-load-key-points";
+import { webPerformancePerfToolsMetrics } from "./web-performance/perf-tools-metrics";
+import { webPerformanceHttpPerformance } from "./web-performance/http-performance";
+import { webPerformanceMinification } from "./web-performance/minification";
+import { webPerformanceScriptsInHead } from "./web-performance/scripts-in-head";
+import { webPerformanceCssSprites } from "./web-performance/css-sprites";
+import { webPerformanceOneFileVsMany } from "./web-performance/one-file-vs-many";
+import { webPerformanceSpeculativeParsing } from "./web-performance/speculative-parsing";
+import { webPerformanceBlockingResources } from "./web-performance/blocking-resources";
+import { webPerformanceDomainsCdn } from "./web-performance/domains-cdn";
+import { webPerformanceDnsLookup } from "./web-performance/dns-lookup";
+import { webPerformanceResourceHints } from "./web-performance/resource-hints";
+import { webPerformanceLazyLoading } from "./web-performance/lazy-loading";
+import { webPerformanceNetworkEmulation } from "./web-performance/network-emulation";
+import { webPerformancePollingWebsocketSse } from "./web-performance/polling-websocket-sse";
+import { webPerformanceProgressiveRendering } from "./web-performance/progressive-rendering";
+import { webPerformanceNonOptimizedPage } from "./web-performance/non-optimized-page";
+import { webPerformanceScrollPerformance } from "./web-performance/scroll-performance";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -714,6 +732,24 @@ export const categories: Category[] = [
       webPerformanceFontMetrics,
       webPerformanceFauxBold,
       webPerformanceOpentypeLigatures,
+      webPerformancePageLoadKeyPoints,
+      webPerformancePerfToolsMetrics,
+      webPerformanceHttpPerformance,
+      webPerformanceMinification,
+      webPerformanceScriptsInHead,
+      webPerformanceCssSprites,
+      webPerformanceOneFileVsMany,
+      webPerformanceSpeculativeParsing,
+      webPerformanceBlockingResources,
+      webPerformanceDomainsCdn,
+      webPerformanceDnsLookup,
+      webPerformanceResourceHints,
+      webPerformanceLazyLoading,
+      webPerformanceNetworkEmulation,
+      webPerformancePollingWebsocketSse,
+      webPerformanceProgressiveRendering,
+      webPerformanceNonOptimizedPage,
+      webPerformanceScrollPerformance,
     ],
   },
   { slug: "version-control", title: "Version Control Systems", articles: [] },
