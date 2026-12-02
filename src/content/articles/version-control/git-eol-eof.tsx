@@ -8,8 +8,8 @@ function Body() {
     <>
       <Subsection>
         <Text>
-          <strong>EOL (конец строки):</strong> в Windows это <strong>CRLF</strong> (\r\n), в Linux
-          и macOS <strong>LF</strong> (\n). Если в команде разные системы, файлы{" "}
+          <strong>EOL (конец строки):</strong> в Windows это <strong>CRLF</strong> (\r\n), в Linux и
+          macOS <strong>LF</strong> (\n). Если в команде разные системы, файлы{" "}
           <strong>меняются целиком</strong> из-за невидимых символов, и diff становится бесполезным,
           а скрипты могут сломаться.
         </Text>

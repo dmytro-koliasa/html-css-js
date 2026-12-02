@@ -371,6 +371,26 @@ import { versionControlGitHooks } from "./version-control/git-hooks";
 import { versionControlGitignoreAttributesKeep } from "./version-control/gitignore-attributes-keep";
 import { versionControlSubtreeSubmodule } from "./version-control/subtree-submodule";
 import { versionControlGitEolEof } from "./version-control/git-eol-eof";
+import { frontendToolingTaskRunner } from "./frontend-tooling/task-runner";
+import { frontendToolingGruntBasics } from "./frontend-tooling/grunt-basics";
+import { frontendToolingGruntProblems } from "./frontend-tooling/grunt-problems";
+import { frontendToolingGulpVsGrunt } from "./frontend-tooling/gulp-vs-grunt";
+import { frontendToolingGulpScss } from "./frontend-tooling/gulp-scss";
+import { frontendToolingGulpTasks } from "./frontend-tooling/gulp-tasks";
+import { frontendToolingGulpAsync } from "./frontend-tooling/gulp-async";
+import { frontendToolingGulpV3V4 } from "./frontend-tooling/gulp-v3-v4";
+import { frontendToolingGruntVsNpmScripts } from "./frontend-tooling/grunt-vs-npm-scripts";
+import { frontendToolingGulpVsNpmScripts } from "./frontend-tooling/gulp-vs-npm-scripts";
+import { frontendToolingNpmScriptsOs } from "./frontend-tooling/npm-scripts-os";
+import { frontendToolingLinter } from "./frontend-tooling/linter";
+import { frontendToolingStyleLinting } from "./frontend-tooling/style-linting";
+import { frontendToolingCustomLintRules } from "./frontend-tooling/custom-lint-rules";
+import { frontendToolingJsLinters } from "./frontend-tooling/js-linters";
+import { frontendToolingLinterStages } from "./frontend-tooling/linter-stages";
+import { frontendToolingLinterIntegration } from "./frontend-tooling/linter-integration";
+import { frontendToolingStylelintVsScssLint } from "./frontend-tooling/stylelint-vs-scss-lint";
+import { frontendToolingOpinionatedLinting } from "./frontend-tooling/opinionated-linting";
+import { frontendToolingPrettier } from "./frontend-tooling/prettier";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -808,7 +828,32 @@ export const categories: Category[] = [
       versionControlGitEolEof,
     ],
   },
-  { slug: "frontend-tooling", title: "Frontend Tooling", articles: [] },
+  {
+    slug: "frontend-tooling",
+    title: "Frontend Tooling",
+    articles: [
+      frontendToolingTaskRunner,
+      frontendToolingGruntBasics,
+      frontendToolingGruntProblems,
+      frontendToolingGulpVsGrunt,
+      frontendToolingGulpScss,
+      frontendToolingGulpTasks,
+      frontendToolingGulpAsync,
+      frontendToolingGulpV3V4,
+      frontendToolingGruntVsNpmScripts,
+      frontendToolingGulpVsNpmScripts,
+      frontendToolingNpmScriptsOs,
+      frontendToolingLinter,
+      frontendToolingStyleLinting,
+      frontendToolingCustomLintRules,
+      frontendToolingJsLinters,
+      frontendToolingLinterStages,
+      frontendToolingLinterIntegration,
+      frontendToolingStylelintVsScssLint,
+      frontendToolingOpinionatedLinting,
+      frontendToolingPrettier,
+    ],
+  },
   { slug: "security", title: "Security", articles: [] },
 ];
 
