@@ -272,6 +272,23 @@ import { webApiHttpMethods } from "./web-api/http-methods";
 import { webApiHttpsSslTls } from "./web-api/https-ssl-tls";
 import { webApiHttp1VsHttp2 } from "./web-api/http1-vs-http2";
 import { webApiHttp2VsHttp3 } from "./web-api/http2-vs-http3";
+import { webApiCanvasVsSvg } from "./web-api/canvas-vs-svg";
+import { webApiCanvasBasics } from "./web-api/canvas-basics";
+import { webApiCanvasRect } from "./web-api/canvas-rect";
+import { webApiCanvasShapes } from "./web-api/canvas-shapes";
+import { webApiCanvasDomPerformance } from "./web-api/canvas-dom-performance";
+import { webApiWebglVsCanvas } from "./web-api/webgl-vs-canvas";
+import { webApiWebglAdvantages } from "./web-api/webgl-advantages";
+import { webApiVertexShader } from "./web-api/vertex-shader";
+import { webApiWebglBuffer } from "./web-api/webgl-buffer";
+import { webApiWebglDrawModes } from "./web-api/webgl-draw-modes";
+import { webApiWebglScaling } from "./web-api/webgl-scaling";
+import { webApiWebAudioApi } from "./web-api/web-audio-api";
+import { webApiAudioMixing } from "./web-api/audio-mixing";
+import { webApiSoundOnWeb } from "./web-api/sound-on-web";
+import { webApiWorkers } from "./web-api/workers";
+import { webApiServiceWorkerUpdate } from "./web-api/service-worker-update";
+import { webApiWorkerMessaging } from "./web-api/worker-messaging";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -590,6 +607,23 @@ export const categories: Category[] = [
       webApiHttpsSslTls,
       webApiHttp1VsHttp2,
       webApiHttp2VsHttp3,
+      webApiCanvasVsSvg,
+      webApiCanvasBasics,
+      webApiCanvasRect,
+      webApiCanvasShapes,
+      webApiCanvasDomPerformance,
+      webApiWebglVsCanvas,
+      webApiWebglAdvantages,
+      webApiVertexShader,
+      webApiWebglBuffer,
+      webApiWebglDrawModes,
+      webApiWebglScaling,
+      webApiWebAudioApi,
+      webApiAudioMixing,
+      webApiSoundOnWeb,
+      webApiWorkers,
+      webApiServiceWorkerUpdate,
+      webApiWorkerMessaging,
     ],
   },
   { slug: "accessibility-seo", title: "Web Accessibility and SEO", articles: [] },
