@@ -90,7 +90,7 @@ if (process.argv.includes("--links")) {
   const curl = process.platform === "win32" ? "C:/Windows/System32/curl.exe" : "curl";
   const status = (url) =>
     new Promise((resolve) => {
-      const child = spawn(curl, ["-s", "-L", "-o", os.devNull, "-w", "%{http_code}", "--max-time", "45", url]);
+      const child = spawn(curl, ["-s", "-L", "-o", os.devNull, "-w", "%{http_code}", "--max-time", "45", "-A", "Mozilla/5.0 (link-check)", "-H", "Accept: text/html,*/*", url]);
       let out = "";
       child.stdout.on("data", (d) => (out += d));
       child.on("close", () => resolve(out || "no response"));

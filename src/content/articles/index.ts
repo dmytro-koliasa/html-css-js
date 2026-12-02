@@ -314,6 +314,20 @@ import { accessibilitySeoLongdesc } from "./accessibility-seo/longdesc";
 import { accessibilitySeoMicrodataMicroformats } from "./accessibility-seo/microdata-microformats";
 import { accessibilitySeoMicrodataTools } from "./accessibility-seo/microdata-tools";
 import { accessibilitySeoAccessibleTables } from "./accessibility-seo/accessible-tables";
+import { webPerformanceFontEmbedding } from "./web-performance/font-embedding";
+import { webPerformanceFontLoading } from "./web-performance/font-loading";
+import { webPerformanceFontPreload } from "./web-performance/font-preload";
+import { webPerformanceFontFormats } from "./web-performance/font-formats";
+import { webPerformanceTooManyFonts } from "./web-performance/too-many-fonts";
+import { webPerformanceFontInliningDisplay } from "./web-performance/font-inlining-display";
+import { webPerformanceFontCors } from "./web-performance/font-cors";
+import { webPerformanceFouc } from "./web-performance/fouc";
+import { webPerformanceFoitFoft } from "./web-performance/foit-foft";
+import { webPerformanceIconFontsProblems } from "./web-performance/icon-fonts-problems";
+import { webPerformanceFontSmoothing } from "./web-performance/font-smoothing";
+import { webPerformanceFontMetrics } from "./web-performance/font-metrics";
+import { webPerformanceFauxBold } from "./web-performance/faux-bold";
+import { webPerformanceOpentypeLigatures } from "./web-performance/opentype-ligatures";
 import type { Category } from "../types";
 
 // Разделы меню и их страницы. Порядок здесь = порядок разделов и статей
@@ -682,7 +696,26 @@ export const categories: Category[] = [
       accessibilitySeoAccessibleTables,
     ],
   },
-  { slug: "web-performance", title: "Web Performance", articles: [] },
+  {
+    slug: "web-performance",
+    title: "Web Performance",
+    articles: [
+      webPerformanceFontEmbedding,
+      webPerformanceFontLoading,
+      webPerformanceFontPreload,
+      webPerformanceFontFormats,
+      webPerformanceTooManyFonts,
+      webPerformanceFontInliningDisplay,
+      webPerformanceFontCors,
+      webPerformanceFouc,
+      webPerformanceFoitFoft,
+      webPerformanceIconFontsProblems,
+      webPerformanceFontSmoothing,
+      webPerformanceFontMetrics,
+      webPerformanceFauxBold,
+      webPerformanceOpentypeLigatures,
+    ],
+  },
   { slug: "version-control", title: "Version Control Systems", articles: [] },
   { slug: "frontend-tooling", title: "Frontend Tooling", articles: [] },
   { slug: "security", title: "Security", articles: [] },
