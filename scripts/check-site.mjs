@@ -8,18 +8,23 @@ import os from "node:os";
 import path from "node:path";
 import { spawn } from "node:child_process";
 
+// --base /подпапка: сайт собран с BASE_PATH и лежит не в корне (как на GitHub Pages)
+const baseArg = process.argv.indexOf("--base");
+const base = baseArg > 0 ? process.argv[baseArg + 1] : "";
 const edge = process.env.BROWSER || "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
 const types = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".woff2": "font/woff2" };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const pages = fs
   .readdirSync("out", { withFileTypes: true })
   .filter((e) => e.isDirectory() && !e.name.startsWith("_") && e.name !== "404")
-  .map((e) => `/${e.name}/`);
-pages.unshift("/");
+  .map((e) => `${base}/${e.name}/`);
+pages.unshift(`${base}/`);
 
 const server = http
   .createServer((req, res) => {
     let p = decodeURIComponent(req.url.split("?")[0]);
+    if (base && !p.startsWith(base)) p = "/__outside__";
+    else p = p.slice(base.length) || "/";
     if (p.endsWith("/")) p += "index.html";
     fs.readFile(path.join("out", p), (e, data) => {
       res.writeHead(e ? 404 : 200, { "Content-Type": types[path.extname(p)] || "application/octet-stream" });

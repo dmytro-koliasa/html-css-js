@@ -15,6 +15,9 @@ type Props = {
   }[];
 };
 
+// Обычные ссылки <a> не знают о basePath (подпапка на GitHub Pages), поэтому добавляем его сами
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 // На широком экране меню видно всегда, на узком открывается кнопкой
 export default function Sidebar({ currentHref, sections }: Props) {
   const [isOpen, setIsOpen] = useState(false);
@@ -78,7 +81,7 @@ export default function Sidebar({ currentHref, sections }: Props) {
                         >
                           {/* обычные ссылки: с next/link кнопка «Назад» ломалась после перехода по якорю */}
                           <a
-                            href={isCurrent ? `#${id}` : `${section.href}#${id}`}
+                            href={isCurrent ? `#${id}` : `${basePath}${section.href}#${id}`}
                             className="sidebar__menu-link"
                             aria-current={isActive ? "location" : undefined}
                             onClick={close}
